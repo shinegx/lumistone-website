@@ -60,11 +60,13 @@ section{scroll-margin-top:76px;max-width:1100px;margin:auto;padding:56px 20px 6p
 .apps{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:1fr;gap:18px;align-items:stretch}
 @media(max-width:960px){.apps{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.apps{grid-template-columns:1fr}}
-.app-card{display:flex;flex-direction:column;height:100%;box-sizing:border-box;background:var(--navy);color:var(--cream);border-radius:14px;padding:26px 22px;transition:.2s;border:1px solid var(--navy)}
-.app-card .lvl{color:var(--gold2);font-size:12.5px;letter-spacing:2.5px;font-weight:700}
-.app-card h3{font-family:Georgia,serif;font-size:20px;color:#fff;margin:6px 0}
-.app-card p{font-size:14px;color:#d8d0ba}
-.app-card .go{margin-top:auto;padding-top:14px;color:var(--gold2);font-weight:700;font-size:14.5px}
+.app-card{display:flex;flex-direction:column;height:100%;box-sizing:border-box;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:14px;padding:22px;box-shadow:0 4px 16px rgba(22,35,58,.05)}
+.app-card:nth-child(even){border-top-color:var(--brick)}
+.app-card .cover{width:100%;aspect-ratio:4/5;border-radius:10px;margin-bottom:16px;overflow:hidden;flex:none;border:1px solid var(--line)}
+.app-card .cover img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.app-card h3{font-family:Georgia,"Noto Serif SC",serif;font-size:19px;color:var(--navy);margin-bottom:8px;line-height:1.4}
+.app-card p{font-size:14.5px;color:#55606e}
+.app-card .foot{margin-top:auto;padding-top:12px;font-size:13.5px;color:var(--brick);font-weight:600}
 .teachers{display:grid;grid-template-columns:repeat(2,1fr);grid-auto-rows:1fr;gap:18px;align-items:stretch}
 @media(max-width:700px){.teachers{grid-template-columns:1fr}}
 .teacher{display:flex;flex-direction:column;height:100%;box-sizing:border-box;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:30px 26px}
@@ -152,10 +154,10 @@ footer .small{font-size:13px;color:#9aa3b2}
     <div class="sec-head"><span class="tag">互动程序</span><h2>与课堂同步的互动练习</h2><div class="rule"></div>
     <p>每个单元配互动练习程序，课后练习有反馈、看得见进步。已报名学生通过老师发送的专属链接进入。</p></div>
     <div class="apps">
-      <div class="app-card"><div class="lvl">SUPER MINDS 2</div><h3>Super Minds 2<br>互动系列</h3><p>词汇、句型、故事与游戏，单元逐个闯关。</p></div>
-      <div class="app-card"><div class="lvl">SUPER MINDS 3</div><h3>Super Minds 3<br>互动系列</h3><p>进阶词汇与句型，阅读与表达同步提升。</p></div>
-      <div class="app-card"><div class="lvl">READING EXPLORER 2</div><h3>Reading Explorer 2<br>程序中心</h3><p>课文精读、技能训练与自查挑战。</p></div>
-      <div class="app-card"><div class="lvl">READING EXPLORER FOUNDATIONS</div><h3>Foundations<br>互动系列</h3><p>阅读技能打地基，篇篇有训练。</p></div>
+      <div class="app-card"><div class="cover"><img src="assets/covers/app-sm2.jpg?v=1" alt="Super Minds 2 互动练习程序界面"></div><h3>Super Minds 2<br>互动练习系列</h3><p>词汇点读、句型工坊、故事时间、游戏区与自查挑战，每个单词、每句话都能听。</p><div class="foot">单元逐个闯关</div></div>
+      <div class="app-card"><div class="cover"><img src="assets/covers/app-sm3.jpg?v=1" alt="Super Minds 3 互动练习程序界面"></div><h3>Super Minds 3<br>互动练习系列</h3><p>进阶词汇与句型，拼词、翻牌、听音游戏与自查挑战，阅读与表达同步提升。</p><div class="foot">进阶闯关，稳步提升</div></div>
+      <div class="app-card"><div class="cover"><img src="assets/covers/app-re2.jpg?v=1" alt="Reading Explorer 2 互动练习程序界面"></div><h3>Reading Explorer 2<br>精读互动系列</h3><p>课文精读、整段跟读与生词点读、拆句训练、阅读理解与分层自查。</p><div class="foot">学精学透每一课</div></div>
+      <div class="app-card"><div class="cover"><img src="assets/covers/app-ref.jpg?v=1" alt="Reading Explorer Foundations 互动练习程序界面"></div><h3>Reading Explorer Foundations<br>精读互动系列</h3><p>阅读技能逐项打地基：信息图、时态、因果关系，篇篇有训练与自查。</p><div class="foot">技能打地基，篇篇有训练</div></div>
     </div>
   </section>
 
@@ -233,10 +235,10 @@ footer .small{font-size:13px;color:#9aa3b2}
     <div class="sec-head"><span class="tag">INTERACTIVE APPS</span><h2>Interactive Practice, in Step with Class</h2><div class="rule"></div>
     <p>Every unit comes with an interactive practice app, so homework gives feedback and progress stays visible. Enrolled students enter through the personal link sent by their teacher.</p></div>
     <div class="apps">
-      <div class="app-card"><div class="lvl">SUPER MINDS 2</div><h3>Super Minds 2 Series</h3><p>Vocabulary, sentence patterns, stories, and games, unit by unit.</p></div>
-      <div class="app-card"><div class="lvl">SUPER MINDS 3</div><h3>Super Minds 3 Series</h3><p>Next-level vocabulary and patterns, reading and expression together.</p></div>
-      <div class="app-card"><div class="lvl">READING EXPLORER 2</div><h3>Reading Explorer 2 Centre</h3><p>Close reading, skills training, and self-check challenges.</p></div>
-      <div class="app-card"><div class="lvl">READING EXPLORER FOUNDATIONS</div><h3>Foundations Series</h3><p>Reading skills from the ground up, passage by passage.</p></div>
+      <div class="app-card"><div class="cover"><img src="assets/covers/app-sm2.jpg?v=1" alt="Super Minds 2 interactive practice app"></div><h3>Super Minds 2<br>Interactive Series</h3><p>Vocabulary audio, sentence workshops, story time, games, and self-check challenges — every word and sentence can be heard.</p><div class="foot">Unit by unit, level by level</div></div>
+      <div class="app-card"><div class="cover"><img src="assets/covers/app-sm3.jpg?v=1" alt="Super Minds 3 interactive practice app"></div><h3>Super Minds 3<br>Interactive Series</h3><p>Next-level vocabulary and patterns with spelling, matching, and listening games plus self-check challenges.</p><div class="foot">Reading and expression, together</div></div>
+      <div class="app-card"><div class="cover"><img src="assets/covers/app-re2.jpg?v=1" alt="Reading Explorer 2 interactive practice app"></div><h3>Reading Explorer 2<br>Close-Reading Series</h3><p>Close reading with paragraph audio and tap-to-hear vocabulary, sentence training, comprehension, and layered self-checks.</p><div class="foot">Master every lesson</div></div>
+      <div class="app-card"><div class="cover"><img src="assets/covers/app-ref.jpg?v=1" alt="Reading Explorer Foundations interactive practice app"></div><h3>Reading Explorer Foundations<br>Close-Reading Series</h3><p>Reading skills from the ground up — infographics, tenses, cause and effect — with training and self-checks in every passage.</p><div class="foot">Skills first, passage by passage</div></div>
     </div>
   </section>
 
