@@ -3,136 +3,273 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LumiStone 光石语言学苑 · 语言之中，遇见文化根脉</title>
-<meta name="description" content="LumiStone 光石语言学苑 — 多伦多万锦 ESL 阅读写作、中文、新移民成人英语、雅思 G 类。Where Language Meets Heritage.">
+<title>LumiStone Education 光石教育 · 语言之中，遇见文化根脉</title>
+<meta name="description" content="LumiStone Education 光石教育 — Markham, GTA, Ontario. ESL Academic Reading & Writing, Chinese Heritage Language, Newcomer Bridge, After-School Program. Where Language Meets Heritage.">
 <style>
+:root{--navy:#16233a;--navy2:#1d3a5f;--cream:#fbf6ea;--paper:#fffdf7;--gold:#b98a2f;--gold2:#d9b45c;--brick:#c25e33;--ink:#243447;--muted:#6b6252;--line:#e8dcc2}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;color:#243447;background:#fdfaf3;line-height:1.7}
+html{scroll-behavior:smooth}
+body{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;color:var(--ink);background:var(--cream);line-height:1.75}
+.serif{font-family:Georgia,"Times New Roman","Noto Serif SC","Songti SC",serif}
 a{color:inherit;text-decoration:none}
-header{position:sticky;top:0;background:rgba(253,250,243,.95);backdrop-filter:blur(6px);border-bottom:1px solid #f0e6d2;z-index:10}
-.nav{max-width:1080px;margin:auto;display:flex;align-items:center;gap:12px;padding:10px 18px}
-.nav img.logo{height:42px;border-radius:8px}
-.nav .brand{font-weight:700;font-size:19px;color:#1d3a5f}
-.nav .brand small{display:block;font-size:11px;font-weight:400;color:#8a7a5a;letter-spacing:1px}
-.nav .links{margin-left:auto;display:flex;gap:18px;font-size:14px;color:#4a5a6a}
-.hero{background:linear-gradient(180deg,#eaf4fb,#fdfaf3);text-align:center;padding:52px 18px 40px}
-.hero img.mascot{width:130px}
-.hero h1{font-size:34px;color:#1d3a5f;margin:14px 0 6px}
-.hero .slogan{font-size:20px;color:#b8860b;font-weight:600}
-.hero .slogan-en{color:#7a8a9a;font-size:14px;letter-spacing:1px;margin-bottom:16px}
-.hero p{max-width:640px;margin:auto;color:#4a5a6a}
-.hero .cta{margin-top:24px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-block;padding:12px 26px;border-radius:999px;font-weight:600;font-size:15px}
-.btn-main{background:#f59e0b;color:#fff}
-.btn-sub{background:#fff;color:#1d3a5f;border:2px solid #dbe7f3}
-.hero-photo{max-width:1080px;margin:28px auto 0;padding:0 18px}
-.hero-photo img{width:100%;border-radius:18px;display:block}
-section{max-width:1080px;margin:auto;padding:48px 18px 8px}
-section h2{font-size:26px;color:#1d3a5f;text-align:center}
-section .sub{text-align:center;color:#8a7a5a;font-size:13px;letter-spacing:2px;margin-bottom:26px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.card{background:#fff;border:1px solid #f0e6d2;border-radius:16px;padding:24px 20px}
-.card .icon{font-size:30px}
-.card h3{font-size:18px;color:#1d3a5f;margin:8px 0 4px}
-.card .en{font-size:12px;color:#9ab;letter-spacing:1px;margin-bottom:8px}
-.card p{font-size:14px;color:#5a6a7a}
-.note{text-align:center;color:#5a6a7a;font-size:14px;margin-top:18px}
-.app-card{display:block;background:#fff;border:1px solid #f0e6d2;border-radius:16px;padding:22px 20px;transition:.2s}
-.app-card:hover{border-color:#f59e0b;transform:translateY(-2px)}
-.app-card h3{color:#1d3a5f;font-size:17px}
-.app-card p{font-size:14px;color:#5a6a7a}
-.app-card .go{color:#f59e0b;font-weight:600;font-size:14px}
-.teachers{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
-.teacher{background:#eaf4fb;border-radius:16px;padding:26px 22px}
-.teacher h3{color:#1d3a5f;font-size:19px}
-.teacher .role{color:#b8860b;font-weight:600;font-size:14px;margin-bottom:8px}
-.teacher p{font-size:14px;color:#44566a}
-.contact{background:#1d3a5f;color:#fff;border-radius:20px;padding:36px 24px;text-align:center;margin:48px auto;max-width:1044px}
-.contact h2{color:#fff}
-.contact .sub{color:#c9a84c}
-.contact p{color:#d7e3f0}
-.contact .wx{font-size:24px;font-weight:700;color:#fbbf24;margin:10px 0}
-footer{text-align:center;padding:26px 18px 40px;color:#8a9aaa;font-size:13px}
-footer img{width:54px;margin-bottom:8px}
-@media(max-width:560px){.nav .links{display:none}.hero h1{font-size:27px}}
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:var(--cream);box-shadow:0 2px 14px rgba(22,35,58,.25)}
+.nav{max-width:1100px;margin:auto;display:flex;align-items:center;gap:14px;padding:12px 20px}
+.nav img.logo{height:44px;width:auto}
+.brand{line-height:1.15}
+.brand .b1{font-family:Georgia,serif;font-size:21px;letter-spacing:.4px;color:#fff}
+.brand .b2{font-size:12px;color:var(--gold2);letter-spacing:3px}
+.nav .links{margin-left:auto;display:none;gap:22px;font-size:14.5px;color:#e9e2d0}
+.nav .links.on{display:flex}
+.nav .links a:hover{color:var(--gold2)}
+.lang-toggle{display:flex;border:1.5px solid var(--gold2);border-radius:999px;overflow:hidden;margin-left:6px;flex:none}
+.lang-toggle button{appearance:none;border:0;background:transparent;color:#e9e2d0;font-size:14px;font-weight:700;padding:7px 16px;cursor:pointer;letter-spacing:1px}
+.lang-toggle button.active{background:var(--gold);color:#fff}
+@media(max-width:760px){.nav .links,.nav .links.on{display:none}.brand .b1{font-size:18px}}
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--navy) 0%,#1e3353 78%,var(--cream) 78.2%);color:var(--cream);text-align:center;padding:56px 20px 0}
+.hero .diamond{position:absolute;right:-70px;top:30px;width:300px;height:300px;border:1.5px solid rgba(217,180,92,.35);transform:rotate(45deg);pointer-events:none}
+.hero .diamond::after{content:"";position:absolute;inset:36px;border:1px solid rgba(217,180,92,.25)}
+.hero img.mascot{width:118px;filter:drop-shadow(0 8px 18px rgba(0,0,0,.35))}
+.hero .kicker{letter-spacing:5px;font-size:13px;color:var(--gold2);margin-top:14px}
+.hero h1{font-family:Georgia,"Noto Serif SC","Songti SC",serif;font-size:42px;font-weight:600;color:#fff;margin:10px 0 4px}
+.hero .slogan{font-size:21px;color:var(--gold2);font-family:Georgia,"Noto Serif SC",serif;font-style:italic}
+.hero p.lead{max-width:660px;margin:16px auto 0;color:#e6dfcd;font-size:16px}
+.cta{margin:26px 0 44px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative;z-index:2}
+.btn{display:inline-block;padding:13px 30px;border-radius:999px;font-weight:700;font-size:15.5px;letter-spacing:.5px}
+.btn-gold{background:var(--gold);color:#fff;box-shadow:0 6px 18px rgba(185,138,47,.4)}
+.btn-ghost{background:rgba(251,246,234,.08);color:var(--cream);border:1.5px solid rgba(217,180,92,.7)}
+.hero-photo{max-width:1020px;margin:0 auto;padding:0 20px;position:relative;z-index:2}
+.hero-photo img{width:100%;display:block;border-radius:16px;border:4px solid #fff;box-shadow:0 14px 34px rgba(22,35,58,.22)}
+section{scroll-margin-top:76px;max-width:1100px;margin:auto;padding:56px 20px 6px}
+.sec-head{text-align:center;margin-bottom:30px}
+.sec-head .tag{display:inline-block;background:var(--navy);color:var(--gold2);font-size:13px;letter-spacing:3px;padding:6px 20px;border-radius:8px;font-weight:700}
+.sec-head h2{font-family:Georgia,"Noto Serif SC","Songti SC",serif;font-size:30px;color:var(--navy);margin-top:14px}
+.sec-head p{color:var(--muted);max-width:640px;margin:8px auto 0;font-size:15px}
+.rule{width:64px;height:3px;background:var(--brick);margin:14px auto 0;border-radius:2px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:14px;padding:26px 22px;box-shadow:0 4px 16px rgba(22,35,58,.05)}
+.card:nth-child(even){border-top-color:var(--brick)}
+.card h3{font-family:Georgia,"Noto Serif SC",serif;font-size:19px;color:var(--navy);margin-bottom:8px;line-height:1.4}
+.card p{font-size:14.5px;color:#55606e}
+.card .foot{margin-top:12px;font-size:13.5px;color:var(--brick);font-weight:600}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.app-card{display:block;background:var(--navy);color:var(--cream);border-radius:14px;padding:26px 22px;transition:.2s;border:1px solid var(--navy)}
+.app-card:hover{transform:translateY(-3px);border-color:var(--gold2)}
+.app-card .lvl{color:var(--gold2);font-size:12.5px;letter-spacing:2.5px;font-weight:700}
+.app-card h3{font-family:Georgia,serif;font-size:20px;color:#fff;margin:6px 0}
+.app-card p{font-size:14px;color:#d8d0ba}
+.app-card .go{margin-top:14px;color:var(--gold2);font-weight:700;font-size:14.5px}
+.teachers{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.teacher{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:30px 26px}
+.teacher .name{font-family:Georgia,"Noto Serif SC",serif;font-size:26px;color:var(--navy)}
+.teacher .role{color:var(--brick);letter-spacing:2px;font-size:13px;font-weight:700;margin:4px 0 12px}
+.teacher p{font-size:15px;color:#4c5766}
+.contact-wrap{max-width:760px;margin:auto;background:var(--navy);color:var(--cream);border-radius:18px;padding:44px 34px;text-align:center;box-shadow:0 16px 36px rgba(22,35,58,.25)}
+.contact-wrap h2{font-family:Georgia,"Noto Serif SC",serif;font-size:30px;color:#fff}
+.contact-wrap .sub{color:var(--gold2);letter-spacing:4px;font-size:13px;margin:6px 0 26px}
+.crow{display:flex;justify-content:center;gap:18px;padding:13px 0;border-top:1px solid rgba(217,180,92,.25);font-size:17px;flex-wrap:wrap}
+.crow .k{color:var(--gold2);letter-spacing:3px;font-size:13px;font-weight:700;padding-top:4px;min-width:92px;text-align:right}
+.crow .v{color:#fff;font-family:Georgia,serif;min-width:230px;text-align:left}
+.crow a.v:hover{color:var(--gold2)}
+@media(max-width:560px){.crow{flex-direction:column;gap:2px;align-items:center}.crow .k,.crow .v{text-align:center;min-width:0}.hero h1{font-size:32px}}
+footer{margin-top:64px;background:var(--navy);color:#cfc7ae;text-align:center;padding:36px 20px 42px}
+footer .fs{font-family:Georgia,serif;font-style:italic;color:var(--brick);font-size:19px}
+footer .fs2{color:#e9e2d0;margin:2px 0 14px}
+footer .small{font-size:13px;color:#9aa3b2}
+.lang-panel{display:none}
+.lang-panel.on{display:block}
 </style>
 </head>
 <body>
-<header><div class="nav">
-<img class="logo" src="assets/logo.png" alt="LumiStone logo">
-<div class="brand">LumiStone 光石语言学苑<small>WHERE LANGUAGE MEETS HERITAGE</small></div>
-<div class="links"><a href="#canada">Canada Programs</a><a href="#china">中国课程</a><a href="#apps">互动程序 Apps</a><a href="#teachers">老师 Teachers</a><a href="#contact">联系 Contact</a></div>
-</div></header>
+<header>
+  <div class="nav">
+    <img class="logo" src="assets/logo.png" alt="LumiStone">
+    <div class="brand"><div class="b1">LumiStone Education</div><div class="b2">光 石 教 育</div></div>
+    <nav class="links on" id="nav-zh">
+      <a href="#ca-zh">加拿大课程</a><a href="#cn-zh">中国课程</a><a href="#apps-zh">互动程序</a><a href="#teachers-zh">老师</a><a href="#contact-zh">联系我们</a>
+    </nav>
+    <nav class="links" id="nav-en">
+      <a href="#ca-en">Canada</a><a href="#cn-en">China Programs</a><a href="#apps-en">Interactive Apps</a><a href="#teachers-en">Teachers</a><a href="#contact-en">Contact Us</a>
+    </nav>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button id="btn-zh" class="active" onclick="setLang('zh')">中文</button>
+      <button id="btn-en" onclick="setLang('en')">EN</button>
+    </div>
+  </div>
+</header>
 
-<div class="hero">
-<img class="mascot" src="assets/mascot.png" alt="小光石">
-<h1>语言之中，遇见文化根脉</h1>
-<div class="slogan-en">WHERE LANGUAGE MEETS HERITAGE</div>
-<p>坐标多伦多万锦。专注 6–16 岁孩子英文阅读与写作，同时开设中文、新移民成人英语听说与雅思 G 类课程。直播小班，每节 1.5 小时，2–6 人。</p>
-<div class="cta">
-<a class="btn btn-main" href="#canada">🇨🇦 Canada Programs</a>
-<a class="btn btn-sub" href="#china">🇨🇳 中国课程体系</a>
-</div>
-<div class="hero-photo"><img src="assets/toronto.jpg" alt="多伦多"></div>
+<!-- ================= 中文版面 ================= -->
+<div class="lang-panel on" id="panel-zh">
+  <div class="hero">
+    <div class="diamond"></div>
+    <img class="mascot" src="assets/mascot.png" alt="小光石">
+    <div class="kicker">MARKHAM · GTA · ONTARIO</div>
+    <h1>光石教育</h1>
+    <div class="slogan">语言之中，遇见文化根脉</div>
+    <p class="lead">扎根多伦多万锦，服务加拿大本地家庭与中国学生两条课程线：本地线对接安省学校体系，中国线以原版教材与互动程序打牢英文根基。</p>
+    <div class="cta">
+      <a class="btn btn-gold" href="#ca-zh">加拿大本地课程</a>
+      <a class="btn btn-ghost" href="#cn-zh">中国课程体系</a>
+    </div>
+    <div class="hero-photo"><img src="assets/toronto.jpg" alt="多伦多"></div>
+  </div>
+
+  <section id="ca-zh">
+    <div class="sec-head"><span class="tag">加拿大本地线</span><h2>为加拿大本地家庭而设</h2><div class="rule"></div>
+    <p>面向多伦多万锦及 GTA 家庭，课程对接安省学校要求：能说，更要会写；落地加拿大，直通课堂。</p></div>
+    <div class="cards">
+      <div class="card"><h3>ESL 学术阅读与写作</h3><p>面向本地中小学生的小班阅读写作课：原版阅读输入、写作结构训练、学校作业与考试文体逐项过关。</p><div class="foot">能说，更要会写</div></div>
+      <div class="card"><h3>课后小站</h3><p>放学后的第二课堂：作业辅导、共享阅读、桌游与好习惯培养，在万锦本地小班进行。</p><div class="foot">放学后的第二课堂</div></div>
+      <div class="card"><h3>寒假营</h3><p>假期集中强化：上午读写与数学，下午桌游、手工与户外，让假期成为弯道。</p><div class="foot">Winter Camp</div></div>
+      <div class="card"><h3>新移民桥课</h3><p>为新落地家庭的孩子与成人而设：校园与生活英语、家长会与学校沟通、雅思 G 类备考。</p><div class="foot">落地加拿大，直通课堂</div></div>
+      <div class="card"><h3>中文读写</h3><p>华裔孩子的中文阅读与写作，由安省 OCT 持证老师授课，在语言之中遇见文化根脉。</p><div class="foot">语言之中，遇见文化根脉</div></div>
+    </div>
+  </section>
+
+  <section id="cn-zh">
+    <div class="sec-head"><span class="tag">中国课程线</span><h2>为中国学生而设</h2><div class="rule"></div>
+    <p>直播小班（每节 1.5 小时，2–6 人），原版教材主线 + 互动程序练习 + 老师逐项反馈，学精学透每个章节。</p></div>
+    <div class="cards">
+      <div class="card"><h3>Super Minds 主线体系</h3><p>大班–一年级拼读与 Super Minds 1，二、三年级 Super Minds 2，四年级 Super Minds 3，五年级 Super Minds 4 并衔接 KET，六年级 Super Minds 5–6 并衔接 PET。</p><div class="foot">一条主线，走稳六年</div></div>
+      <div class="card"><h3>Reading Explorer 精读</h3><p>原版阅读理解训练：逐段拆词、拆句、拆题，阅读技能逐项攻克，词汇语法在句子里解决。</p><div class="foot">教材给输入，程序给反馈，老师给方向</div></div>
+      <div class="card"><h3>专项技能班</h3><p>听说、读写、写作、语法四门专项：Unlock、Great Writing、Grammar in Use，开班前单项测评分班。</p><div class="foot">哪里弱，补哪里</div></div>
+      <div class="card"><h3>互动程序配套</h3><p>每个单元配互动练习程序：词汇点读、句型工坊、故事时间、游戏区与自查挑战，课后练习有反馈、看得见进步。</p><div class="foot">练习不再是黑箱</div></div>
+    </div>
+  </section>
+
+  <section id="apps-zh">
+    <div class="sec-head"><span class="tag">互动程序</span><h2>点开就能练</h2><div class="rule"></div>
+    <p>与课堂同步的互动练习程序，手机、平板、电脑均可打开。</p></div>
+    <div class="apps">
+      <a class="app-card" href="https://shinegx.github.io/lumistone-english-apps/sm2/"><div class="lvl">SUPER MINDS 2</div><h3>Super Minds 2 互动系列</h3><p>词汇、句型、故事与游戏，单元逐个闯关。</p><div class="go">进入系列 →</div></a>
+      <a class="app-card" href="https://shinegx.github.io/lumistone-english-apps/sm3/"><div class="lvl">SUPER MINDS 3</div><h3>Super Minds 3 互动系列</h3><p>进阶词汇与句型，阅读与表达同步提升。</p><div class="go">进入系列 →</div></a>
+      <a class="app-card" href="https://shinegx.github.io/lumistone-english-apps/re2/"><div class="lvl">READING EXPLORER 2</div><h3>Reading Explorer 2 程序中心</h3><p>课文精读、技能训练与自查挑战。</p><div class="go">进入系列 →</div></a>
+      <a class="app-card" href="https://shinegx.github.io/lumistone-english-apps/ref/"><div class="lvl">READING EXPLORER FOUNDATIONS</div><h3>Foundations 互动系列</h3><p>阅读技能打地基，篇篇有训练。</p><div class="go">进入系列 →</div></a>
+    </div>
+  </section>
+
+  <section id="teachers-zh">
+    <div class="sec-head"><span class="tag">老师介绍</span><h2>谁在教您的孩子</h2><div class="rule"></div></div>
+    <div class="teachers">
+      <div class="teacher"><div class="name">Lucian Gao</div><div class="role">创始人 · 教育顾问</div>
+      <p>原某东方老师，16 年教学经验，教过上万名孩子；蒙特利尔 MBA、留学总监背景，美国 TESOL 全认证。现居多伦多万锦，主讲英文阅读写作与新移民英语。</p></div>
+      <div class="teacher"><div class="name">Jo 老师</div><div class="role">中文读写 · OCT 持证</div>
+      <p>安省 OCT 持证教师，16 年一线教学与管理经验，负责中文阅读与写作课程。</p></div>
+    </div>
+  </section>
+
+  <section id="contact-zh">
+    <div class="contact-wrap">
+      <h2>联系我们</h2><div class="sub">CONTACT US</div>
+      <div class="crow"><span class="k">地 址</span><span class="v">Markham, GTA, Ontario</span></div>
+      <div class="crow"><span class="k">邮 箱</span><a class="v" href="mailto:lucian@lumistone.ca">lucian@lumistone.ca</a></div>
+      <div class="crow"><span class="k">电 话</span><a class="v" href="tel:+16477602288">647-760-2288</a></div>
+      <div class="crow"><span class="k">网 站</span><span class="v">lumistone.ca</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="fs">Where Language Meets Heritage</div>
+    <div class="fs2">语言之中，遇见文化根脉</div>
+    <div class="small">© LumiStone Education 光石教育 · Markham, GTA, Ontario</div>
+  </footer>
 </div>
 
-<section id="canada">
-<h2>🇨🇦 Canada Programs · 加拿大本地课程</h2><div class="sub">FOR FAMILIES IN MARKHAM &amp; TORONTO</div>
-<div class="cards">
-<div class="card"><div class="icon">📖</div><h3>ESL Reading &amp; Writing</h3><div class="en">SMALL CLASSES · AGES 6–16</div><p>English reading and writing for school success in Ontario — vocabulary, comprehension, and structured writing, with interactive app practice and instant feedback.</p></div>
-<div class="card"><div class="icon">🏫</div><h3>After-School Program</h3><div class="en">课后小站 · MARKHAM</div><p>Homework support, board games, shared reading, French exposure, and good study habits in a warm, structured after-school setting.</p></div>
-<div class="card"><div class="icon">❄️</div><h3>Winter Camp</h3><div class="en">寒假营 · WINTER BREAK</div><p>Reading, writing, and math in the morning; board games, crafts, and outdoor time in the afternoon. A balanced winter break in Markham.</p></div>
-<div class="card"><div class="icon">🗣️</div><h3>Newcomer Adult ESL</h3><div class="en">新移民成人英语听说</div><p>Speaking and listening for newcomer parents — school communication, daily life, and workplace English. Confidence first, accuracy next.</p></div>
-<div class="card"><div class="icon">🎯</div><h3>IELTS General Training</h3><div class="en">雅思 G 类</div><p>Immigration-stream IELTS preparation across listening, reading, writing, and speaking, trained to test standards.</p></div>
-<div class="card"><div class="icon">🀄</div><h3>Chinese Reading &amp; Writing</h3><div class="en">中文读写 · OCT TEACHER</div><p>Heritage Chinese literacy taught by an Ontario OCT-certified teacher, keeping the mother tongue alive in a Canadian childhood.</p></div>
-</div>
-<p class="note">Live online &amp; in-person in Markham · 1.5-hour sessions · Small classes of 2–6</p>
-</section>
+<!-- ================= English Panel ================= -->
+<div class="lang-panel" id="panel-en">
+  <div class="hero">
+    <div class="diamond"></div>
+    <img class="mascot" src="assets/mascot.png" alt="LumiStone mascot">
+    <div class="kicker">MARKHAM · GTA · ONTARIO</div>
+    <h1>LumiStone Education</h1>
+    <div class="slogan">Where Language Meets Heritage</div>
+    <p class="lead">Rooted in Markham, Toronto, we run two distinct program lines: a Canada line aligned with Ontario schools for local families, and a China line built on original textbooks and interactive practice for students in China.</p>
+    <div class="cta">
+      <a class="btn btn-gold" href="#ca-en">Canada Programs</a>
+      <a class="btn btn-ghost" href="#cn-en">China Programs</a>
+    </div>
+    <div class="hero-photo"><img src="assets/toronto.jpg" alt="Toronto"></div>
+  </div>
 
-<section id="china">
-<h2>🇨🇳 中国课程体系 · Online Programs for China</h2><div class="sub">直播小班 · 每节 1.5 小时 · 2–6 人</div>
-<div class="cards">
-<div class="card"><div class="icon">🌟</div><h3>Super Minds 主线体系</h3><div class="en">CAMBRIDGE SUPER MINDS PATHWAY</div><p>大班–一年级：自然拼读 + Super Minds 1；二–三年级：Super Minds 2；四年级：Super Minds 3；五年级：Super Minds 4 + KET；六年级：Super Minds 5–6 + PET。学精学透每个章节。</p></div>
-<div class="card"><div class="icon">🔍</div><h3>Reading Explorer 精读</h3><div class="en">NATIONAL GEOGRAPHIC READING EXPLORER</div><p>原版阅读逐段拆词、拆句、拆题，阅读技能专项训练，配互动程序：每段音频、生词点读、即时反馈。</p></div>
-<div class="card"><div class="icon">🎧</div><h3>专项技能班 · 听说</h3><div class="en">UNLOCK LISTENING &amp; SPEAKING</div><p>Unlock Listening &amp; Speaking 1–3 册，12 节 × 1.5 小时，开班前单项测评分班，按真实水平训练。</p></div>
-<div class="card"><div class="icon">✍️</div><h3>专项技能班 · 读写与写作</h3><div class="en">UNLOCK R&amp;W · GREAT WRITING</div><p>Unlock Reading &amp; Writing、Great Writing 系统写作训练，从句子到段落到篇章。</p></div>
-<div class="card"><div class="icon">🧩</div><h3>专项技能班 · 语法</h3><div class="en">GRAMMAR IN USE</div><p>Grammar in Use 红蓝绿三册，在句子里解决语法，不讲空理论，强调运用。</p></div>
-<div class="card"><div class="icon">📱</div><h3>互动程序全程配套</h3><div class="en">INTERACTIVE APPS INCLUDED</div><p>每个单元配互动小程序：词汇点读、句型工坊、故事时间、游戏区、自查挑战。教材给输入，程序给反馈，老师给方向。</p></div>
-</div>
-<p class="note">面向中国学生 · 腾讯会议直播 · 作业网页打卡 · 家长可见学习进度</p>
-</section>
+  <section id="ca-en">
+    <div class="sec-head"><span class="tag">CANADA LINE</span><h2>For Families in Canada</h2><div class="rule"></div>
+    <p>For families in Markham and across the GTA, aligned with Ontario school expectations: speak well, write even better; land in Canada, walk straight into the classroom.</p></div>
+    <div class="cards">
+      <div class="card"><h3>ESL · Academic Reading &amp; Writing</h3><p>Small-group reading and writing classes for local elementary and secondary students: authentic reading input, writing structure, and school assignments and exam genres mastered step by step.</p><div class="foot">Speak well. Write even better.</div></div>
+      <div class="card"><h3>After-School Program</h3><p>A second classroom after school in Markham: homework support, shared reading, board games, and good study habits.</p><div class="foot">The second classroom after school</div></div>
+      <div class="card"><h3>Winter Camp</h3><p>Holiday intensives: literacy and math in the morning, board games, crafts, and outdoor time in the afternoon.</p><div class="foot">Make the break count</div></div>
+      <div class="card"><h3>Newcomer Bridge</h3><p>English for newly landed families — children and adults: school and daily-life English, parent-teacher communication, and IELTS General preparation.</p><div class="foot">Land in Canada, straight into the classroom</div></div>
+      <div class="card"><h3>Chinese · Heritage Language &amp; Culture</h3><p>Chinese reading and writing for heritage learners, taught by an Ontario OCT-certified teacher.</p><div class="foot">Where language meets heritage</div></div>
+    </div>
+  </section>
 
-<section id="apps">
-<h2>互动学习程序</h2><div class="sub">INTERACTIVE APPS</div>
-<div class="cards">
-<a class="app-card" href="https://shinegx.github.io/lumistone-english-apps/sm2/"><h3>Super Minds 2 互动系列</h3><p>词汇点读、句型工坊、故事时间、游戏区、自查挑战，集星闯关。</p><span class="go">进入系列 →</span></a>
-<a class="app-card" href="https://shinegx.github.io/lumistone-english-apps/sm3/"><h3>Super Minds 3 互动系列</h3><p>进阶词汇与句型训练，听说读写多模式练习。</p><span class="go">进入系列 →</span></a>
-<a class="app-card" href="https://shinegx.github.io/lumistone-english-apps/re2/"><h3>Reading Explorer 2 程序中心</h3><p>原版阅读逐段精读，每段配音频、生词点读与阅读技能训练。</p><span class="go">进入系列 →</span></a>
-<a class="app-card" href="https://shinegx.github.io/lumistone-english-apps/ref/"><h3>Reading Explorer Foundations</h3><p>阅读技能专项：图表理解、时态、因果关系，逐课突破。</p><span class="go">进入系列 →</span></a>
-</div>
-</section>
+  <section id="cn-en">
+    <div class="sec-head"><span class="tag">CHINA LINE</span><h2>For Students in China</h2><div class="rule"></div>
+    <p>Live online small classes (1.5 hours, 2–6 students): an original-textbook main line, interactive practice apps, and item-by-item teacher feedback.</p></div>
+    <div class="cards">
+      <div class="card"><h3>Super Minds Main Line</h3><p>Phonics and Super Minds 1 in Kindergarten–Grade 1, Super Minds 2 in Grades 2–3, Super Minds 3 in Grade 4, Super Minds 4 with KET in Grade 5, and Super Minds 5–6 with PET in Grade 6.</p><div class="foot">One main line, six steady years</div></div>
+      <div class="card"><h3>Reading Explorer</h3><p>Authentic reading comprehension training: words, sentences, and questions unpacked paragraph by paragraph; vocabulary and grammar solved inside real sentences.</p><div class="foot">Textbooks give input, apps give feedback, teachers give direction</div></div>
+      <div class="card"><h3>Skills Specialist Classes</h3><p>Listening &amp; speaking, reading &amp; writing, writing, and grammar: Unlock, Great Writing, and Grammar in Use, with placement testing before enrolment.</p><div class="foot">Fix the weak spot, precisely</div></div>
+      <div class="card"><h3>Interactive Practice Apps</h3><p>Every unit comes with an interactive practice app: vocabulary audio, sentence workshops, story time, games, and self-check challenges — progress you can see.</p><div class="foot">Practice is no longer a black box</div></div>
+    </div>
+  </section>
 
-<section id="teachers">
-<h2>老师介绍</h2><div class="sub">OUR TEACHERS</div>
-<div class="teachers">
-<div class="teacher"><h3>Lucian 老师</h3><div class="role">创始人 · 英文阅读写作</div>
-<p>原某东方老师，16 年教学经验，教过上万名孩子。蒙特利尔 MBA，留学行业总监背景，美国 TESOL 全认证。现居多伦多万锦，专注 ESL 阅读写作教学与互动学习程序开发。</p></div>
-<div class="teacher"><h3>Jo 老师</h3><div class="role">中文读写 · OCT 持证教师</div>
-<p>安大略省 OCT 持证教师，负责中文阅读与写作课程，帮助海外华人孩子守住母语根脉。</p></div>
-</div>
-</section>
+  <section id="apps-en">
+    <div class="sec-head"><span class="tag">INTERACTIVE APPS</span><h2>Tap and Practise</h2><div class="rule"></div>
+    <p>Interactive practice aligned with our classes — works on phones, tablets, and computers.</p></div>
+    <div class="apps">
+      <a class="app-card" href="https://shinegx.github.io/lumistone-english-apps/sm2/"><div class="lvl">SUPER MINDS 2</div><h3>Super Minds 2 Series</h3><p>Vocabulary, sentence patterns, stories, and games, unit by unit.</p><div class="go">Enter series →</div></a>
+      <a class="app-card" href="https://shinegx.github.io/lumistone-english-apps/sm3/"><div class="lvl">SUPER MINDS 3</div><h3>Super Minds 3 Series</h3><p>Next-level vocabulary and patterns, reading and expression together.</p><div class="go">Enter series →</div></a>
+      <a class="app-card" href="https://shinegx.github.io/lumistone-english-apps/re2/"><div class="lvl">READING EXPLORER 2</div><h3>Reading Explorer 2 Centre</h3><p>Close reading, skills training, and self-check challenges.</p><div class="go">Enter series →</div></a>
+      <a class="app-card" href="https://shinegx.github.io/lumistone-english-apps/ref/"><div class="lvl">READING EXPLORER FOUNDATIONS</div><h3>Foundations Series</h3><p>Reading skills from the ground up, passage by passage.</p><div class="go">Enter series →</div></a>
+    </div>
+  </section>
 
-<div class="contact" id="contact">
-<h2>联系我们</h2><div class="sub">CONTACT</div>
-<p>微信 / 小红书</p>
-<div class="wx">lumistone0822</div>
-<p>多伦多万锦 · Markham, Toronto</p>
+  <section id="teachers-en">
+    <div class="sec-head"><span class="tag">OUR TEACHERS</span><h2>Who Teaches Your Child</h2><div class="rule"></div></div>
+    <div class="teachers">
+      <div class="teacher"><div class="name">Lucian Gao</div><div class="role">FOUNDER &amp; EDUCATION CONSULTANT</div>
+      <p>Formerly with a leading Chinese education group, with 16 years of teaching experience and more than ten thousand students taught; Montreal MBA, former study-abroad director, fully TESOL-certified in the U.S. Based in Markham, Toronto, he leads our English reading &amp; writing and newcomer English programs.</p></div>
+      <div class="teacher"><div class="name">Ms. Jo</div><div class="role">CHINESE READING &amp; WRITING · OCT</div>
+      <p>Ontario OCT-certified teacher with 16 years of frontline teaching and management experience, leading our Chinese reading and writing program.</p></div>
+    </div>
+  </section>
+
+  <section id="contact-en">
+    <div class="contact-wrap">
+      <h2>Contact Us</h2><div class="sub">GET IN TOUCH</div>
+      <div class="crow"><span class="k">LOCATION</span><span class="v">Markham, GTA, Ontario</span></div>
+      <div class="crow"><span class="k">EMAIL</span><a class="v" href="mailto:lucian@lumistone.ca">lucian@lumistone.ca</a></div>
+      <div class="crow"><span class="k">PHONE</span><a class="v" href="tel:+16477602288">647-760-2288</a></div>
+      <div class="crow"><span class="k">WEB</span><span class="v">lumistone.ca</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="fs">Where Language Meets Heritage</div>
+    <div class="fs2">LumiStone Education</div>
+    <div class="small">© LumiStone Education · Markham, GTA, Ontario</div>
+  </footer>
 </div>
 
-<footer>
-<img src="assets/mascot.png" alt="小光石">
-<div>LumiStone 光石语言学苑 · 语言之中，遇见文化根脉</div>
-<div>Where Language Meets Heritage · lumistone.ca</div>
-</footer>
+<script>
+function setLang(l){
+  document.getElementById('panel-zh').classList.toggle('on', l==='zh');
+  document.getElementById('panel-en').classList.toggle('on', l==='en');
+  document.getElementById('nav-zh').classList.toggle('on', l==='zh');
+  document.getElementById('nav-en').classList.toggle('on', l==='en');
+  document.getElementById('btn-zh').classList.toggle('active', l==='zh');
+  document.getElementById('btn-en').classList.toggle('active', l==='en');
+  document.documentElement.lang = l==='zh' ? 'zh-CN' : 'en';
+  try{ localStorage.setItem('lumistone-lang', l); }catch(e){}
+  window.scrollTo({top:0});
+}
+(function(){
+  var q = new URLSearchParams(location.search).get('lang');
+  var saved = null;
+  try{ saved = localStorage.getItem('lumistone-lang'); }catch(e){}
+  if(q==='en' || q==='zh'){ setLang(q); }
+  else if(saved==='en'){ setLang('en'); }
+})();
+</script>
 </body>
 </html>
