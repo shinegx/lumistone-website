@@ -85,56 +85,12 @@ footer{margin-top:64px;background:var(--navy);color:#cfc7ae;text-align:center;pa
 footer .fs{font-family:Georgia,serif;font-style:italic;color:var(--brick);font-size:19px}
 footer .fs2{color:#e9e2d0;margin:2px 0 14px}
 footer .small{font-size:13px;color:#9aa3b2}
-
-.pathway{margin:0 0 44px}
-.pathway>h3{font-family:Georgia,"Noto Serif SC",serif;font-size:25px;color:var(--navy);text-align:center}
-.pathway .sub{text-align:center;color:var(--muted);font-size:15px;margin:6px auto 18px;max-width:760px}
-.pills{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:22px}
-.pill{border-radius:999px;padding:7px 18px;font-size:13.5px;font-weight:700;color:#fff;background:var(--navy)}
-.pill.teal{background:#0e7c7b}.pill.amber{background:#d99a16}.pill.red{background:#c0392b}
-.stage{font-weight:800;color:var(--navy);margin:22px 0 10px;font-size:16px;border-bottom:1px solid var(--line);padding-bottom:6px}
-.stage span{color:var(--muted);font-weight:400;font-size:13.5px;margin-left:8px}
-.rows{display:grid;gap:10px}
-.row{display:flex;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden;align-items:stretch}
-.row .g{flex:0 0 92px;background:var(--navy);color:#fff;font-family:Georgia,serif;font-weight:700;font-size:19px;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px 6px}
-.row .b{padding:12px 18px;flex:1}
-.row .t{font-weight:800;color:var(--navy);font-size:16.5px}
-.row .m{color:#0e7c7b;font-size:13.5px;font-weight:600}
-.row .d{color:#55606e;font-size:14px}
-.row .badge{flex:none;align-self:flex-start;margin:14px 14px 0 0;background:#fdecea;color:#c0392b;font-size:12px;font-weight:700;border-radius:999px;padding:3px 12px}
-.mini{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.mini.five{grid-template-columns:repeat(5,1fr)}
-.mini.three{grid-template-columns:repeat(3,1fr)}
-@media(max-width:960px){.mini,.mini.five{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.mini,.mini.five,.mini.three{grid-template-columns:1fr}.row .g{flex-basis:64px;font-size:16px}.row .badge{display:none}}
-.mcard{background:var(--paper);border:1px solid var(--line);border-top:4px solid #0e7c7b;border-radius:12px;padding:18px}
-.mcard.amber{border-top-color:#d99a16}.mcard.red{border-top-color:#c0392b}
-.mcard h4{color:var(--navy);font-size:16.5px;margin-bottom:6px}
-.mcard p{font-size:14px;color:#55606e}
-.mcard .m{color:#0e7c7b;font-size:13.5px;font-weight:600}
-.mcard .go{margin-top:10px;display:inline-block;background:#e6f4f3;color:#0e7c7b;font-size:13px;font-weight:700;border-radius:999px;padding:3px 12px}
-.dual{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-@media(max-width:760px){.dual{grid-template-columns:1fr}}
-.track{background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.track h4{background:var(--navy);color:#fff;padding:12px 18px;font-size:17px}
-.track.red h4{background:#c0392b}
-.track .item{padding:13px 18px;border-top:1px solid var(--line)}
-.track .item:first-of-type{border-top:0}
-.track .t{font-weight:800;color:var(--navy)}
-.track .t b{color:#c0392b;font-family:Georgia,serif;margin-right:8px}
-.track .m{color:#0e7c7b;font-size:13.5px;font-weight:600}
-.track .d{color:#55606e;font-size:14px}
-.method{background:var(--navy);color:#fff;border-radius:14px;padding:22px;text-align:center;margin-top:26px}
-.method h4{font-size:19px;margin-bottom:12px}
-.method .steps{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.method .steps span{border:1.5px solid rgba(255,255,255,.7);border-radius:999px;padding:6px 18px;font-weight:700;font-size:14px}
-.note{color:var(--muted);font-size:13px;margin-top:14px}
+.lang-panel{display:none}
+.lang-panel.on{display:block}
 .story{max-width:860px;margin:auto;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:14px;padding:38px 44px;box-shadow:0 4px 16px rgba(22,35,58,.05)}
 @media(max-width:560px){.story{padding:28px 24px}}
 .story p{font-size:16px;color:#3d4a5c;margin-bottom:16px}
 .story .story-slogan{font-family:Georgia,"Noto Serif SC","Songti SC",serif;font-style:italic;font-size:20px;color:var(--brick);text-align:center;margin:22px 0 0}
-.lang-panel{display:none}
-.lang-panel.on{display:block}
 </style>
 </head>
 <body>
@@ -165,7 +121,7 @@ footer .small{font-size:13px;color:#9aa3b2}
     <div class="slogan">语言之中，遇见文化根脉</div>
     <p class="lead">扎根多伦多万锦，服务加拿大本地家庭与中国学生两条课程线：本地线对接安省学校体系，中国线以原版教材与互动程序打牢英文根基。</p>
     <div class="cta">
-      <a class="btn btn-gold" href="#series-zh">课程体系</a>
+      <a class="btn btn-gold" href="#series-zh">课程体系系列</a>
       <a class="btn btn-ghost" href="#projects-zh">项目与服务</a>
     </div>
     <div class="hero-photo"><img src="assets/toronto.jpg" alt="多伦多"></div>
@@ -182,79 +138,21 @@ footer .small{font-size:13px;color:#9aa3b2}
   </section>
 
   <section id="series-zh">
-    <div class="sec-head"><span class="tag">课程体系</span><h2>两条 K-12 英语课程体系</h2><div class="rule"></div>
-    <p>加拿大与中国两条线分开走：加拿大线对标安省课程和本地考点，中国线原版课程打底子、校内衔接讲义管分数。直播小班 2–6 人，每节 1.5 小时。</p></div>
-
-    <div class="pathway">
-      <h3>加拿大 K-12 英语课程体系</h3>
-      <p class="sub">一条主线 · 一座桥 · 一条横轴，全部对标安省课程和本地考点</p>
-      <div class="pills"><span class="pill">主线 ELA 读写拔高（按年级）</span><span class="pill teal">桥 新移民 ESL 衔接（按水平）</span><span class="pill amber">横轴 演讲与辩论</span></div>
-      <div class="stage">01 主线：ELA 读写拔高<span>按年级同步，每个年级挂一个本地考点或学分节点</span></div>
-      <div class="stage">小学低段<span>G1–G3</span></div><div class="rows"><div class="row"><div class="g">G1</div><div class="b"><div class="t">北美原版拼读与阅读启蒙</div><div class="m">WonderSkills Starter + 自然拼读</div><div class="d">自主读懂短句，规范字母书写和大小写</div></div></div><div class="row"><div class="g">G2</div><div class="b"><div class="t">原版语文进阶</div><div class="m">WonderSkills Basic</div><div class="d">标点、句子完整，写出 3–5 句的小段落</div></div></div><div class="row"><div class="g">G3</div><div class="b"><div class="t">阅读理解与段落写作</div><div class="m">WonderSkills Intermediate</div><div class="d">找主旨、找细节；一段话有开头、展开、结尾</div></div><span class="badge">EQAO 3 年级读写</span></div></div>
-      <div class="stage">小学高段<span>G4–G6</span></div><div class="rows"><div class="row"><div class="g">G4</div><div class="b"><div class="t">非虚构阅读与结构写作</div><div class="m">WonderSkills Advanced + LumiStone 读写转化讲义</div><div class="d">读懂说明文和科普文，学会按结构写段落</div></div></div><div class="row"><div class="g">G5</div><div class="b"><div class="t">精读与多段落写作</div><div class="m">WonderSkills Master + 整本书阅读</div><div class="d">从段落写到 3–5 段短文，开始写观点</div></div></div><div class="row"><div class="g">G6</div><div class="b"><div class="t">深度阅读与议论文入门</div><div class="m">Wonders G6 选篇 + 整本书阅读</div><div class="d">观点 + 证据 + 解释，写出完整的议论短文</div></div><span class="badge">EQAO 6 年级读写</span></div></div>
-      <div class="stage">初中<span>G7–G8</span></div><div class="rows"><div class="row"><div class="g">G7</div><div class="b"><div class="t">整本书阅读与文学写作</div><div class="m">《The Giver》 + Great Writing 2</div><div class="d">读小说、做阅读图，开始写文学短评</div></div></div><div class="row"><div class="g">G8</div><div class="b"><div class="t">文学分析与 ISU 预备</div><div class="m">《Animal Farm》 + Great Writing 3</div><div class="d">500–600 词文学短论文，提前接上 9 年级英语</div></div><span class="badge">Grade 9 英语预备</span></div></div>
-      <div class="stage">高中学分段<span>G9–G12</span></div><div class="rows"><div class="row"><div class="g">G9</div><div class="b"><div class="t">ENL1W 同步拔高</div><div class="m">课内篇目 + 《To Kill a Mockingbird》</div><div class="d">九年级去分流英语：分析、论证、口头展示</div></div><span class="badge">ENL1W</span></div><div class="row"><div class="g">G10</div><div class="b"><div class="t">ENG2D 同步 + OSSLT 冲刺</div><div class="m">课内篇目（SightLines 10 作选文来源）</div><div class="d">议论文、新闻写作和 OSSLT 题型全覆盖</div></div><span class="badge">OSSLT 毕业必过</span></div><div class="row"><div class="g">G11</div><div class="b"><div class="t">ENG3U 学术写作</div><div class="m">课内篇目（Echoes 11 作选文来源）+ MLA 引用</div><div class="d">研究型论文、文学分析和规范引用</div></div><span class="badge">ENG3U</span></div><div class="row"><div class="g">G12</div><div class="b"><div class="t">ENG4U 冲分 + 大学申请文书</div><div class="m">《Macbeth》 + 现代文本批判性阅读</div><div class="d">冲高 ENG4U 分数，写好大学补充材料</div></div><span class="badge">ENG4U 计入录取均分</span></div></div>
-      <div class="stage">02 桥：新移民 ESL 衔接轨<span>按英语水平分级，不按年级；目标是 1–2 年接入主线</span></div>
-      <div class="mini">
-        <div class="mcard"><h4>小学桥</h4><p>G1–G6 新来的孩子</p><p class="m">Reach Higher 1A–6B</p><p>生活英语 → 学科英语，跟上班级阅读</p><span class="go">→ 接入主线 G1–G6</span></div>
-        <div class="mcard"><h4>初中桥</h4><p>G7–G9 新来的孩子</p><p class="m">Reading Explorer Foundations → 1</p><p>学术词汇、长难句与写作</p><span class="go">→ 接入主线 G8–G9</span></div>
-        <div class="mcard"><h4>高中桥</h4><p>G9–G12 新来的孩子</p><p class="m">Reading Explorer 2 → 3 + 学术写作</p><p>对接学校 ESLAO–ESLEO，追上 ENG2D</p><span class="go">→ 接入主线 G10–G11</span></div>
-        <div class="mcard"><h4>插班生雅思分支</h4><p>来加不满 4 年 / 国际生</p><p class="m">雅思官方真题 + 学术写作</p><p>只给读不满 4 年加拿大高中的学生</p><span class="go">→ 大学英语成绩</span></div>
-      </div>
-      <p class="note">说明：在加拿大高中读满 4 年的学生，多伦多大学等院校一般可免英语成绩，12 年级真正决定录取的是 ENG4U 分数。</p>
-      <div class="stage">03 横轴：演讲与辩论<span>G3–G12 贯穿全学段：读完就写，写完就讲</span></div>
-      <div class="mini three">
-        <div class="mcard amber"><h4>G3–G5</h4><p>看图讲故事、2 分钟演讲</p></div>
-        <div class="mcard amber"><h4>G6–G8</h4><p>观点演讲、入门辩论</p></div>
-        <div class="mcard amber"><h4>G9–G12</h4><p>正式辩论、ISU 口头展示</p></div>
-      </div>
-      <div class="stage">04 招牌短期班<span>按季节开，招生最快的入口</span></div>
-      <div class="mini five">
-        <div class="mcard red"><h4>OSSLT 冲刺班</h4><p class="m">G10</p><p>秋季 / 春季考前开班</p></div>
-        <div class="mcard red"><h4>9 年级预备班</h4><p class="m">G7–G8</p><p>短篇、小说 ISU、诗歌、文学论文</p></div>
-        <div class="mcard red"><h4>私校入学英语</h4><p class="m">G5–G8</p><p>SSAT / UTS 读写</p></div>
-        <div class="mcard red"><h4>大学申请文书</h4><p class="m">G12</p><p>补充材料和个人陈述</p></div>
-        <div class="mcard red"><h4>阅读思维营</h4><p class="m">G2–G3</p><p>拓展阅读与思维</p></div>
-      </div>
-      <div class="method"><h4>LumiStone 读写转化四步法</h4><div class="steps"><span>① 配难度</span><span>② 先猜后查</span><span>③ 放进句子</span><span>④ 读完就写</span></div></div>
-      <p class="note">教材和考点信息以安省教育部、EQAO 及各校官方说明为准。</p>
-      <div class="stage">中文读写（加拿大线）<span>面向本地华裔孩子学中文</span></div>
-      <div class="rows"><div class="row"><div class="g">中文</div><div class="b"><div class="t">中文阅读与写作</div><div class="m">加拿大线 · 本地华裔孩子</div><div class="d">为在加拿大长大的华裔孩子而设：中文阅读与写作，由安省 OCT 持证的 Jo 授课，在语言之中遇见文化根脉。</div></div></div></div>
-    </div>
-
-    <div class="pathway">
-      <h3>国内 K-12 英语课程体系</h3>
-      <p class="sub">原版课程打底子，校内衔接讲义管分数，两条线同步走</p>
-      <div class="pills"><span class="pill">原版课 剑桥 Super Minds 主线</span><span class="pill amber">衔接讲义 对照校内课本单元</span><span class="pill red">考试 KET 五年级 · PET 六年级</span></div>
-      <p class="note" style="text-align:center">校内教材覆盖：小学 人教 PEP / 外研 / 译林 · 初中 人教 / 外研 2024 新版 · 高中 人教 / 外研 / 北师大 2019 版</p>
-      <div class="stage">00 衔接讲义怎么用<span>每节原版课配一份讲义，把原版里学到的东西直接落到校内考试上</span></div>
-      <div class="mini">
-        <div class="mcard amber"><h4>① 对单元</h4><p>原版课文和校内课本按同一话题、同一语法点配对</p></div>
-        <div class="mcard amber"><h4>② 搬词句</h4><p>原版里的词和句型，对照校内单元词表和重点句型</p></div>
-        <div class="mcard amber"><h4>③ 练题型</h4><p>用校内同款题型练：完形、阅读、语法填空、书面表达</p></div>
-        <div class="mcard amber"><h4>④ 测进度</h4><p>每单元一张小测，对照校内单元测验查漏</p></div>
-      </div>
-      <div class="stage">01 小学段<span>Super Minds 一本接一本，校内课本逐单元对照，阅读写作从五年级起步</span></div>
-      <div class="stage">预备<span>大班–G2</span></div><div class="rows"><div class="row"><div class="g">大班–G1</div><div class="b"><div class="t">拼读与规范书写</div><div class="m">Oxford Phonics World 1–5 + Super Minds 1</div><div class="d">字母书写和大小写规范；多数地区三年级才开英语课，提前把拼读打牢</div></div><span class="badge">预备级</span></div><div class="row"><div class="g">G2</div><div class="b"><div class="t">原版入门</div><div class="m">Super Minds 2 前 6 个单元</div><div class="d">提前接触三年级上册话题和高频词（人教 PEP / 外研 / 译林），为 G3 接校内课本做准备</div></div><span class="badge">预备级</span></div></div>
-      <div class="stage">同步<span>G3–G6 · 按国内学生实际进度排</span></div><div class="rows"><div class="row"><div class="g">G3</div><div class="b"><div class="t">原版 + 校内同步</div><div class="m">Super Minds 2 第 1–6 单元</div><div class="d">三年级课本逐单元对照：话题、句型、单元测验题型</div></div><span class="badge">课标一级</span></div><div class="row"><div class="g">G4</div><div class="b"><div class="t">收尾 + 进阶</div><div class="m">Super Minds 2 第 7–9 单元 → Super Minds 3</div><div class="d">上学期收尾 Super Minds 2，下学期进 Super Minds 3；现在进行时、一般过去时对上校内进度</div></div><span class="badge">课标一级</span></div><div class="row"><div class="g">G5</div><div class="b"><div class="t">小学高段</div><div class="m">Super Minds 4 + KET 培训</div><div class="d">五年级同步 + 写作起步（4–5 句看图写话）；课标二级 505 词逐个过，开始接触初中词</div></div><span class="badge">KET (A2)</span></div><div class="row"><div class="g">G6</div><div class="b"><div class="t">小升初 · PET 预备</div><div class="m">Super Minds 5–6 + PET 培训</div><div class="d">六年级收尾 + 初一上册（2024 新版）前几个单元预习；写作 5–6 句，PET 培训在六年级结束时完成</div></div><span class="badge">PET (B1)</span></div></div>
-      <div class="stage">02 初中段<span>原版练阅读技能，讲义对准校内进度和中考题型</span></div><div class="rows"><div class="row"><div class="g">G7</div><div class="b"><div class="t">初一语法与阅读技能</div><div class="m">Cambridge Think 1 + Reading Explorer Foundations</div><div class="d">初一同步（人教 / 外研 2024 新版）：单元语法 + 完形、任务型阅读</div></div><span class="badge">初一期中期末</span></div><div class="row"><div class="g">G8</div><div class="b"><div class="t">初二阅读与语法全覆盖</div><div class="m">Reading Explorer 1 + English Grammar in Use</div><div class="d">动词不定式、宾语从句、被动语态对上校内进度；中考题型提前练</div></div><span class="badge">初二期中期末</span></div><div class="row"><div class="g">G9</div><div class="b"><div class="t">中考冲刺</div><div class="m">Reading Explorer 2 + 历年中考真题</div><div class="d">中考题型全练：阅读、任务型阅读、完形、语法填空、书面表达；课标三级约 1600 词</div></div><span class="badge">中考英语 120 分</span></div></div>
-      <p class="note">以浙江为例：2024 年起全省统一命题，英语卷面 120 分（笔试 100 + 听力 20，部分地市用人机对话）。其他省份按当地中考调整。</p>
-      <div class="stage">03 高中段：双轨<span>高一定方向：体制内冲高考，国际轨冲雅思托福</span></div>
-      <div class="dual">
-        <div class="track"><h4>体制内 · 新高考</h4>
-          <div class="item"><div class="t"><b>G10</b>七选五 + 完形 + 语法填空</div><div class="m">Reading Explorer 3 + 新高考真题</div><div class="d">对照必修教材（人教 / 外研 / 北师大 2019 版），词汇量向 3000 推进</div></div>
-          <div class="item"><div class="t"><b>G11</b>应用文 + 读后续写</div><div class="m">Reading Explorer 4 + 读后续写专项</div><div class="d">动作、心理、环境描写；应用文 15 分 + 读后续写 25 分两项专练</div></div>
-          <div class="item"><div class="t"><b>G12</b>高考 150 分全卷冲刺</div><div class="m">全国卷真题 + 模考</div><div class="d">听力 30 · 阅读 50 · 语言运用 30 · 写作 40</div></div>
-        </div>
-        <div class="track red"><h4>国际轨 · 出国</h4>
-          <div class="item"><div class="t"><b>G10</b>学术英语衔接</div><div class="m">Reading Explorer 3 + 雅思 / 托福基础</div><div class="d">学术词汇、听力笔记、口语框架</div></div>
-          <div class="item"><div class="t"><b>G11</b>标化强化</div><div class="m">剑桥雅思真题 + 托福 TPO</div><div class="d">高二结束前雅思 6.5 或托福 90+</div></div>
-          <div class="item"><div class="t"><b>G12</b>冲刺 + 文书</div><div class="m">雅思 / 托福冲刺 + 一对一写作口语</div><div class="d">雅思 7.0–7.5 或托福 100+，配合申请文书</div></div>
-        </div>
-      </div>
-      <p class="note">新高考一卷（浙江等省使用）写作为应用文 + 读后续写，不考概要写作。</p>
-      <div class="method"><h4>LumiStone 读写转化四步法</h4><div class="steps"><span>① 配难度</span><span>② 先猜后查</span><span>③ 放进句子</span><span>④ 读完就写</span></div></div>
-      <p class="note">注：剑桥 KET（A2 Key for Schools）建议 11–14 岁报考，PET（B1 Preliminary for Schools）建议 13 岁以上报考；剑桥不设最低年龄限制，六年级结束时完成 PET 培训，学生达到 B1 水平后即可报考。考试分值与题型以各省教育考试院当年公布为准。</p>
+    <div class="sec-head"><span class="tag">课程体系</span><h2>教材系列</h2><div class="rule"></div>
+    <p>十二大教材系列，卡片标注适用课程线：<br>加拿大本地线对接安省学校体系，中国线直播小班（每节 1.5 小时，2–6 人）学精学透每个章节。</p></div>
+    <div class="cards">
+      <div class="card"><div class="cover"><img src="assets/covers/phonics.jpg?v=4" alt="Oxford Phonics World"></div><span class="line-tag">双线 · 加拿大 / 中国</span><h3>Oxford Phonics<br>自然拼读系列</h3><p>Oxford Phonics World 系统拼读：字母音、拼读规则、见词能读、听音能写，为阅读写作打地基，衔接 Super Minds 主线与 ESL 读写。</p><div class="app-note">📱 配互动小程序：课后练习有反馈、看得见进步</div><div class="foot">拼读先行，阅读无忧</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/super-minds.jpg?v=4" alt="Super Minds"></div><span class="line-tag">中国线</span><h3>Super Minds<br>系列</h3><p>剑桥 Super Minds 1–6 主线：大班–一年级拼读 + Super Minds 1，二、三年级 Super Minds 2，四年级 Super Minds 3，五年级 Super Minds 4 并衔接 KET，六年级 Super Minds 5–6 并衔接 PET。</p><div class="app-note">📱 配互动小程序：课后练习有反馈、看得见进步</div><div class="foot">一条主线，走稳六年</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/reading-explorer.jpg?v=4" alt="Reading Explorer"></div><span class="line-tag">双线 · 加拿大 / 中国</span><h3>Reading Explorer<br>系列</h3><p>国家地理 Reading Explorer 原版精读：逐段拆词、拆句、拆题，阅读技能逐项攻克，词汇语法在句子里解决。</p><div class="app-note">📱 配互动小程序：课后练习有反馈、看得见进步</div><div class="foot">教材给输入，程序给反馈，老师给方向</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/unlock.jpg?v=4" alt="Unlock"></div><span class="line-tag">中国线</span><h3>Unlock<br>系列</h3><p>剑桥 Unlock 听说与读写：Listening &amp; Speaking 1–3 册、Reading &amp; Writing 2–3 册，12 节 × 1.5 小时专项班，开班前单项测评分班，按真实水平训练。</p><div class="app-note">📱 配互动小程序：课后练习有反馈、看得见进步</div><div class="foot">哪里弱，补哪里</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/great-writing.jpg?v=4" alt="Great Writing"></div><span class="line-tag">双线 · 加拿大 / 中国</span><h3>Great Writing<br>系列</h3><p>国家地理 Great Writing 系统写作：从句子到段落到篇章，逐级搭建写作能力，专项班 12 节 × 1.5 小时。</p><div class="app-note">📱 配互动小程序：课后练习有反馈、看得见进步</div><div class="foot">从句子到篇章</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/esl-rw.jpg?v=4" alt="Reading and Writing Skills"></div><span class="line-tag">加拿大线</span><h3>ESL<br>学术读写系列</h3><p>面向本地中小学生的小班阅读写作：原版阅读输入、写作结构训练、学校作业与考试文体逐项过关，能说，更要会写。</p><div class="app-note">📱 配互动小程序：课后练习有反馈、看得见进步</div><div class="foot">能说，更要会写</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/grammar-in-use.jpg?v=4" alt="English Grammar in Use"></div><span class="line-tag">中国线</span><h3>Grammar in Use<br>语法</h3><p>剑桥 Grammar in Use 红蓝绿三册：在句子里解决语法，不讲空理论，强调运用，专项班按真实水平分班。</p><div class="app-note">📱 配互动小程序：课后练习有反馈、看得见进步</div><div class="foot">语法在句子里解决</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/think.jpg?v=1" alt="Cambridge Think"></div><span class="line-tag">中国线</span><h3>Cambridge Think<br>系列</h3><p>剑桥 Think 青少年综合教材：初一 Think 1 衔接 Reading Explorer Foundations，语法与阅读技能同步推进，对接校内单元与题型。</p><div class="app-note">📱 配互动小程序：课后练习有反馈、看得见进步</div><div class="foot">语法阅读，一起进阶</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/wonderskills.jpg?v=1" alt="WonderSkills"></div><span class="line-tag">加拿大线</span><h3>WonderSkills<br>系列</h3><p>McGraw Hill WonderSkills 分级阅读：Starter / Basic / Intermediate / Advanced / Master，加拿大线 G1–G5 拼读启蒙到段落写作、结构写作的主线教材。</p><div class="app-note">📱 配互动小程序：课后练习有反馈、看得见进步</div><div class="foot">分级阅读，逐级登高</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/wonders.jpg?v=1" alt="McGraw Hill Wonders"></div><span class="line-tag">加拿大线</span><h3>Wonders<br>系列</h3><p>McGraw Hill Wonders 北美原版 ELA 教材：加拿大线 G6 深度阅读与议论文入门选篇，观点、证据、解释写成完整短文，对接 EQAO 6 年级。</p><div class="app-note">📱 配互动小程序：课后练习有反馈、看得见进步</div><div class="foot">北美原版，深度阅读</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/reach-higher.jpg?v=1" alt="Reach Higher"></div><span class="line-tag">加拿大线</span><h3>Reach Higher<br>系列</h3><p>国家地理 Reach Higher 1A–6B：新移民小学桥教材，生活英语到学科英语，跟着原版教材上本地课堂，1–2 年接入 ELA 主线。</p><div class="app-note">📱 配互动小程序：课后练习有反馈、看得见进步</div><div class="foot">新移民桥，直通主线</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/chinese.jpg?v=5" alt="中文教材"></div><span class="line-tag">加拿大线</span><h3>中文读写</h3><p>面向加拿大本地华裔孩子学中文：中文阅读与写作，由安省 OCT 持证老师授课，在语言之中遇见文化根脉。</p><div class="app-note">📱 配互动小程序：课后练习有反馈、看得见进步</div><div class="foot">语言之中，遇见文化根脉</div></div>
     </div>
   </section>
 
@@ -265,8 +163,7 @@ footer .small{font-size:13px;color:#9aa3b2}
       <div class="card"><div class="cover"><img src="assets/covers/ielts.jpg?v=4" alt="IELTS General Training"></div><span class="line-tag">双线 · 加拿大 / 中国</span><h3>雅思 G 类</h3><p>面向移民与工作的雅思 General Training 备考项目：听、读、写、说四项逐项训练与模考反馈。</p><div class="app-note">📱 配互动小程序：课后练习有反馈、看得见进步</div><div class="foot">四项逐项过关</div></div>
       <div class="card"><div class="cover"><img src="assets/covers/after-school.jpg?v=4" alt="课后小站"></div><span class="line-tag">加拿大线</span><h3>课后小站</h3><p>放学后的第二课堂：作业辅导、共享阅读、桌游与好习惯培养，在万锦本地小班进行。</p><div class="app-note">📱 配互动小程序：课后练习有反馈、看得见进步</div><div class="foot">放学后的第二课堂</div></div>
       <div class="card"><div class="cover"><img src="assets/covers/winter-camp.jpg?v=4" alt="Winter and Summer Camp"></div><span class="line-tag">加拿大线</span><h3>寒暑假营</h3><p>寒暑假室内集中强化：上午读写与数学，下午桌游与手工，让假期成为弯道。</p><div class="app-note">📱 配互动小程序：课后练习有反馈、看得见进步</div><div class="foot">室内营 · Indoor Camp</div></div>
-      <div class="card"><div class="cover"><img src="assets/covers/newcomer.jpg?v=4" alt="Newcomer Bridge"></div><span class="line-tag">加拿大线</span><h3>新移民桥课</h3><p>新移民 ESL 衔接轨：小学桥 Reach Higher、初中桥 Reading Explorer Foundations → 1、高中桥 Reading Explorer 2 → 3，按水平分级，1–2 年接入 ELA 主线。配单独的视频互动课——动画视频课 + 互动练习，课后也能反复练。</p><div class="app-note">🎬 配视频互动课：动画视频课 + 互动练习</div><div class="foot">落地加拿大，直通课堂</div></div>
-      <div class="card"><div class="cover"><img src="assets/covers/chinese.jpg?v=5" alt="中文教材"></div><span class="line-tag">加拿大线</span><h3>中文读写</h3><p>华裔孩子的中文阅读与写作，由安省 OCT 持证的 Jo 授课，在语言之中遇见文化根脉。</p><div class="foot">语言之中，遇见文化根脉</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/newcomer.jpg?v=4" alt="Newcomer Bridge"></div><span class="line-tag">加拿大线</span><h3>新移民桥课</h3><p>为新落地家庭的孩子与成人而设：校园与生活英语、家长会与学校沟通。配单独的视频互动课——动画视频课 + 互动练习，课后也能反复练。</p><div class="app-note">🎬 配视频互动课：动画视频课 + 互动练习</div><div class="foot">落地加拿大，直通课堂</div></div>
       <div class="card"><div class="cover"><img src="assets/covers/interactive-apps.jpg?v=4" alt="互动程序"></div><span class="line-tag">双线 · 加拿大 / 中国</span><h3>互动小程序</h3><p>每个单元配互动练习程序：词汇点读、句型工坊、故事时间、游戏区与自查挑战。已报名学生通过老师发送的专属链接进入。</p><div class="app-note">📱 配互动小程序：课后练习有反馈、看得见进步</div><div class="foot">练习不再是黑箱</div></div>
     </div>
   </section>
@@ -319,7 +216,7 @@ footer .small{font-size:13px;color:#9aa3b2}
     <div class="slogan">Where Language Meets Heritage</div>
     <p class="lead">Rooted in Markham, Toronto, we run two distinct program lines: a Canada line aligned with Ontario schools for local families, and a China line built on original textbooks and interactive practice for students in China.</p>
     <div class="cta">
-      <a class="btn btn-gold" href="#series-en">Curriculum</a>
+      <a class="btn btn-gold" href="#series-en">Textbook Series</a>
       <a class="btn btn-ghost" href="#projects-en">Programs &amp; Services</a>
     </div>
     <div class="hero-photo"><img src="assets/toronto.jpg" alt="Toronto"></div>
@@ -336,78 +233,21 @@ footer .small{font-size:13px;color:#9aa3b2}
   </section>
 
   <section id="series-en">
-    <div class="sec-head"><span class="tag">CURRICULUM</span><h2>Two K-12 English Pathways</h2><div class="rule"></div>
-    <p>Canada and China run as separate lines: the Canada line aligns with the Ontario curriculum and local checkpoints; the China line builds foundations with original textbooks and protects school scores with bridging handouts. Live small classes of 2–6 students, 1.5 hours per session.</p></div>
-    <div class="pathway">
-      <h3>Canada K-12 English Pathway</h3>
-      <p class="sub">One main line · one bridge · one cross-cutting axis — all aligned with Ontario curriculum and local checkpoints</p>
-      <div class="pills"><span class="pill">Main Line: ELA Reading &amp; Writing (by grade)</span><span class="pill teal">Bridge: Newcomer ESL (by level)</span><span class="pill amber">Axis: Speech &amp; Debate</span></div>
-      <div class="stage">01 Main Line: ELA Reading &amp; Writing<span>By grade, each year tied to a local checkpoint or credit milestone</span></div>
-      <div class="stage">Early Elementary<span>G1–G3</span></div><div class="rows"><div class="row"><div class="g">G1</div><div class="b"><div class="t">North American Phonics & Reading Start</div><div class="m">WonderSkills Starter + phonics</div><div class="d">Read short sentences independently; letter formation and capitalization</div></div></div><div class="row"><div class="g">G2</div><div class="b"><div class="t">Language Arts Foundations</div><div class="m">WonderSkills Basic</div><div class="d">Punctuation and complete sentences; 3–5 sentence paragraphs</div></div></div><div class="row"><div class="g">G3</div><div class="b"><div class="t">Comprehension & Paragraph Writing</div><div class="m">WonderSkills Intermediate</div><div class="d">Main idea and details; paragraphs with opening, development, closing</div></div><span class="badge">EQAO Grade 3</span></div></div>
-      <div class="stage">Upper Elementary<span>G4–G6</span></div><div class="rows"><div class="row"><div class="g">G4</div><div class="b"><div class="t">Nonfiction Reading & Structured Writing</div><div class="m">WonderSkills Advanced + LumiStone reading-to-writing handouts</div><div class="d">Expository and science texts; structured paragraphs</div></div></div><div class="row"><div class="g">G5</div><div class="b"><div class="t">Close Reading & Multi-Paragraph Writing</div><div class="m">WonderSkills Master + whole-book reading</div><div class="d">From paragraphs to 3–5 paragraph pieces; writing opinions</div></div></div><div class="row"><div class="g">G6</div><div class="b"><div class="t">Deep Reading & Argument Writing</div><div class="m">Wonders Grade 6 selections + whole-book reading</div><div class="d">Claim + evidence + explanation in a complete argumentative piece</div></div><span class="badge">EQAO Grade 6</span></div></div>
-      <div class="stage">Middle School<span>G7–G8</span></div><div class="rows"><div class="row"><div class="g">G7</div><div class="b"><div class="t">Whole-Book Reading & Literary Writing</div><div class="m">The Giver + Great Writing 2</div><div class="d">Novel study, reading maps, first literary responses</div></div></div><div class="row"><div class="g">G8</div><div class="b"><div class="t">Literary Analysis & ISU Preparation</div><div class="m">Animal Farm + Great Writing 3</div><div class="d">500–600 word literary essays; ready for Grade 9 English</div></div><span class="badge">Grade 9 Ready</span></div></div>
-      <div class="stage">High School Credits<span>G9–G12</span></div><div class="rows"><div class="row"><div class="g">G9</div><div class="b"><div class="t">ENL1W Support & Enrichment</div><div class="m">Course texts + To Kill a Mockingbird</div><div class="d">Destreamed Grade 9 English: analysis, argument, oral presentation</div></div><span class="badge">ENL1W</span></div><div class="row"><div class="g">G10</div><div class="b"><div class="t">ENG2D + OSSLT Sprint</div><div class="m">Course texts (SightLines 10 as a selection source)</div><div class="d">Argumentative and news writing; full OSSLT question coverage</div></div><span class="badge">OSSLT Required</span></div><div class="row"><div class="g">G11</div><div class="b"><div class="t">ENG3U Academic Writing</div><div class="m">Course texts (Echoes 11 as a selection source) + MLA citation</div><div class="d">Research essays, literary analysis, proper citation</div></div><span class="badge">ENG3U</span></div><div class="row"><div class="g">G12</div><div class="b"><div class="t">ENG4U Score Push + University Applications</div><div class="m">Macbeth + critical reading of modern texts</div><div class="d">Raise the ENG4U mark; strong supplementary applications</div></div><span class="badge">ENG4U in Admission Average</span></div></div>
-      <div class="stage">02 Bridge: Newcomer ESL Pathway<span>Grouped by English level, not grade; goal: join the main line within 1–2 years</span></div>
-      <div class="mini">
-        <div class="mcard"><h4>Elementary Bridge</h4><p>Newcomers in G1–G6</p><p class="m">Reach Higher 1A–6B</p><p>From everyday English to academic English; keep up with class reading</p><span class="go">→ Joins Main Line G1–G6</span></div>
-        <div class="mcard"><h4>Middle-School Bridge</h4><p>Newcomers in G7–G9</p><p class="m">Reading Explorer Foundations → 1</p><p>Academic vocabulary, complex sentences, and writing</p><span class="go">→ Joins Main Line G8–G9</span></div>
-        <div class="mcard"><h4>High-School Bridge</h4><p>Newcomers in G9–G12</p><p class="m">Reading Explorer 2 → 3 + academic writing</p><p>Aligned with school ESLAO–ESLEO, catching up to ENG2D</p><span class="go">→ Joins Main Line G10–G11</span></div>
-        <div class="mcard"><h4>IELTS Branch for Late Arrivals</h4><p>In Canada under 4 years / international students</p><p class="m">Official IELTS papers + academic writing</p><p>Only for students who will not complete 4 years of Canadian high school</p><span class="go">→ University English Requirement</span></div>
-      </div>
-      <p class="note">Note: students who complete 4 years of high school in Canada are generally exempt from English scores at universities such as U of T; in Grade 12, the ENG4U mark is what decides admission.</p>
-      <div class="stage">03 Axis: Speech &amp; Debate<span>G3–G12 across all stages: read it, write it, present it</span></div>
-      <div class="mini three">
-        <div class="mcard amber"><h4>G3–G5</h4><p>Picture storytelling, 2-minute speeches</p></div>
-        <div class="mcard amber"><h4>G6–G8</h4><p>Opinion speeches, introductory debate</p></div>
-        <div class="mcard amber"><h4>G9–G12</h4><p>Formal debate, ISU oral presentations</p></div>
-      </div>
-      <div class="stage">04 Signature Short Courses<span>Seasonal intakes</span></div>
-      <div class="mini five">
-        <div class="mcard red"><h4>OSSLT Sprint</h4><p class="m">G10</p><p>Before the fall / spring sitting</p></div>
-        <div class="mcard red"><h4>Grade 9 Prep</h4><p class="m">G7–G8</p><p>Short stories, novel ISU, poetry, literary essays</p></div>
-        <div class="mcard red"><h4>Private-School English</h4><p class="m">G5–G8</p><p>SSAT / UTS reading &amp; writing</p></div>
-        <div class="mcard red"><h4>University Applications</h4><p class="m">G12</p><p>Supplementary materials and personal statements</p></div>
-        <div class="mcard red"><h4>Reading &amp; Thinking Camp</h4><p class="m">G2–G3</p><p>Extended reading and thinking</p></div>
-      </div>
-      <div class="method"><h4>The LumiStone Reading-to-Writing Method</h4><div class="steps"><span>1 Match the Level</span><span>2 Guess, Then Check</span><span>3 Put It in a Sentence</span><span>4 Read, Then Write</span></div></div>
-      <p class="note">Textbook and checkpoint information follows the Ontario Ministry of Education, EQAO, and individual schools.</p>
-      <div class="stage">Chinese Reading &amp; Writing (Canada Line)<span>For local heritage learners learning Chinese</span></div>
-      <div class="rows"><div class="row"><div class="g">中文</div><div class="b"><div class="t">Chinese Reading &amp; Writing</div><div class="m">Canada Line · Local heritage learners</div><div class="d">For Chinese-heritage children growing up in Canada: Chinese reading and writing, taught by Jo, an Ontario OCT-certified teacher.</div></div></div></div>
-    </div>
-
-    <div class="pathway">
-      <h3>China K-12 English Pathway</h3>
-      <p class="sub">Original textbooks build the foundation; bridging handouts protect school scores — both lines move together</p>
-      <div class="pills"><span class="pill">Original Course: Cambridge Super Minds Main Line</span><span class="pill amber">Bridging Handouts Matched to School Units</span><span class="pill red">Exams: KET in Grade 5 · PET in Grade 6</span></div>
-      <p class="note" style="text-align:center">School textbooks covered: Elementary PEP / FLTRP / Yilin · Middle school PEP / FLTRP 2024 editions · High school PEP / FLTRP / BNU 2019 editions</p>
-      <div class="stage">00 How the Bridging Handouts Work<span>Every original-textbook lesson comes with a handout that lands what was learned directly on school exams</span></div>
-      <div class="mini">
-        <div class="mcard amber"><h4>1 Match the Unit</h4><p>Original texts paired with school units by topic and grammar point</p></div>
-        <div class="mcard amber"><h4>2 Transfer Words &amp; Sentences</h4><p>Words and patterns checked against school unit word lists and key sentences</p></div>
-        <div class="mcard amber"><h4>3 Practise School Formats</h4><p>Cloze, reading, grammar fill-in, and written expression in school formats</p></div>
-        <div class="mcard amber"><h4>4 Test the Progress</h4><p>A quiz per unit, checked against school unit tests to find gaps</p></div>
-      </div>
-      <div class="stage">01 Elementary<span>Super Minds book by book, school textbooks matched unit by unit; reading and writing from Grade 5</span></div>
-      <div class="stage">Foundation<span>Kindergarten–G2</span></div><div class="rows"><div class="row"><div class="g">K–G1</div><div class="b"><div class="t">Phonics & Handwriting</div><div class="m">Oxford Phonics World 1–5 + Super Minds 1</div><div class="d">Letter formation and capitalization; phonics secured before school English begins in Grade 3 in most regions</div></div><span class="badge">Foundation</span></div><div class="row"><div class="g">G2</div><div class="b"><div class="t">Original-Textbook Start</div><div class="m">Super Minds 2, Units 1–6</div><div class="d">Early exposure to Grade 3 topics and high-frequency words (PEP / FLTRP / Yilin editions)</div></div><span class="badge">Foundation</span></div></div>
-      <div class="stage">In Sync<span>G3–G6 · paced to students' real progress in China</span></div><div class="rows"><div class="row"><div class="g">G3</div><div class="b"><div class="t">Original Textbook + School Sync</div><div class="m">Super Minds 2, Units 1–6</div><div class="d">Unit-by-unit alignment with the Grade 3 school textbook: topics, patterns, test formats</div></div><span class="badge">Curriculum Level 1</span></div><div class="row"><div class="g">G4</div><div class="b"><div class="t">Finish & Advance</div><div class="m">Super Minds 2, Units 7–9 → Super Minds 3</div><div class="d">Finish Super Minds 2, then Super Minds 3; present continuous and past simple aligned with school</div></div><span class="badge">Curriculum Level 1</span></div><div class="row"><div class="g">G5</div><div class="b"><div class="t">Upper Elementary</div><div class="m">Super Minds 4 + KET preparation</div><div class="d">Grade 5 sync plus first writing (4–5 sentence picture writing); 505 Level-2 words; first middle-school vocabulary</div></div><span class="badge">KET (A2)</span></div><div class="row"><div class="g">G6</div><div class="b"><div class="t">Transition to Middle School · PET</div><div class="m">Super Minds 5–6 + PET preparation</div><div class="d">Finish elementary, preview Grade 7 (2024 edition); 5–6 sentence writing; PET training completed by end of Grade 6</div></div><span class="badge">PET (B1)</span></div></div>
-      <div class="stage">02 Middle School<span>Original texts train reading skills; handouts target school progress and Zhongkao formats</span></div><div class="rows"><div class="row"><div class="g">G7</div><div class="b"><div class="t">Grade 7 Grammar & Reading Skills</div><div class="m">Cambridge Think 1 + Reading Explorer Foundations</div><div class="d">Grade 7 sync (PEP / FLTRP 2024 editions): unit grammar, cloze, task-based reading</div></div><span class="badge">Midterm & Final</span></div><div class="row"><div class="g">G8</div><div class="b"><div class="t">Grade 8 Reading & Grammar Coverage</div><div class="m">Reading Explorer 1 + English Grammar in Use</div><div class="d">Infinitives, object clauses, passive voice aligned with school; early Zhongkao formats</div></div><span class="badge">Midterm & Final</span></div><div class="row"><div class="g">G9</div><div class="b"><div class="t">Zhongkao Sprint</div><div class="m">Reading Explorer 2 + past Zhongkao papers</div><div class="d">Full-format practice: reading, task-based reading, cloze, grammar fill-in, writing; about 1,600 Level-3 words</div></div><span class="badge">Zhongkao English 120</span></div></div>
-      <p class="note">Zhejiang example: unified provincial papers since 2024, English out of 120 (100 written + 20 listening, human–computer dialogue in some cities). Other provinces follow their local Zhongkao.</p>
-      <div class="stage">03 High School: Dual Track<span>Direction set in Grade 10: Gaokao at home, IELTS/TOEFL for study abroad</span></div>
-      <div class="dual">
-        <div class="track"><h4>Domestic Track · New Gaokao</h4>
-          <div class="item"><div class="t"><b>G10</b>Seven-Choose-Five + Cloze + Grammar Fill-In</div><div class="m">Reading Explorer 3 + New Gaokao papers</div><div class="d">Matched to required textbooks (PEP / FLTRP / BNU 2019); vocabulary toward 3,000</div></div>
-          <div class="item"><div class="t"><b>G11</b>Practical Writing + Continuation Writing</div><div class="m">Reading Explorer 4 + continuation-writing training</div><div class="d">Action, psychology, and setting description; practical writing (15) and continuation (25) trained separately</div></div>
-          <div class="item"><div class="t"><b>G12</b>Full-Paper Gaokao Sprint (150)</div><div class="m">National papers + mock exams</div><div class="d">Listening 30 · Reading 50 · Language Use 30 · Writing 40</div></div>
-        </div>
-        <div class="track red"><h4>International Track · Study Abroad</h4>
-          <div class="item"><div class="t"><b>G10</b>Academic English Bridge</div><div class="m">Reading Explorer 3 + IELTS / TOEFL foundations</div><div class="d">Academic vocabulary, listening notes, speaking frameworks</div></div>
-          <div class="item"><div class="t"><b>G11</b>Standardized-Test Intensive</div><div class="m">Cambridge IELTS papers + TOEFL TPO</div><div class="d">IELTS 6.5 or TOEFL 90+ by the end of Grade 11</div></div>
-          <div class="item"><div class="t"><b>G12</b>Sprint + Applications</div><div class="m">IELTS / TOEFL sprint + one-to-one writing &amp; speaking</div><div class="d">IELTS 7.0–7.5 or TOEFL 100+, with application essays</div></div>
-        </div>
-      </div>
-      <p class="note">The New Gaokao Paper I (used in Zhejiang and other provinces) tests practical writing plus continuation writing, not summary writing.</p>
-      <div class="method"><h4>The LumiStone Reading-to-Writing Method</h4><div class="steps"><span>1 Match the Level</span><span>2 Guess, Then Check</span><span>3 Put It in a Sentence</span><span>4 Read, Then Write</span></div></div>
-      <p class="note">Note: Cambridge KET (A2 Key for Schools) is recommended for ages 11–14 and PET (B1 Preliminary for Schools) for 13+; Cambridge sets no minimum age. PET training is completed by the end of Grade 6, and students may sit the exam once they reach B1. Scores and formats follow each provincial examination authority's current announcement.</p>
+    <div class="sec-head"><span class="tag">CURRICULUM</span><h2>Textbook Series</h2><div class="rule"></div>
+    <p>Twelve textbook series, each card tagged by line:<br>the Canada line aligns with Ontario schools; the China line runs live online small classes (1.5 hours, 2–6 students).</p></div>
+    <div class="cards">
+      <div class="card"><div class="cover"><img src="assets/covers/phonics.jpg?v=4" alt="Oxford Phonics World"></div><span class="line-tag">CANADA / CHINA</span><h3>Oxford Phonics<br>Series</h3><p>Systematic phonics with Oxford Phonics World: letter sounds, decoding rules, reading new words and spelling from sound — the foundation for reading and writing, leading into Super Minds and ESL literacy.</p><div class="app-note">📱 Interactive practice app included — feedback after every session</div><div class="foot">Phonics first, reading with ease</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/super-minds.jpg?v=4" alt="Super Minds"></div><span class="line-tag">CHINA LINE</span><h3>Super Minds Series</h3><p>Cambridge Super Minds 1–6 main line: phonics and Super Minds 1 in Kindergarten–Grade 1, Super Minds 2 in Grades 2–3, Super Minds 3 in Grade 4, Super Minds 4 with KET in Grade 5, Super Minds 5–6 with PET in Grade 6.</p><div class="app-note">📱 Interactive practice app included — feedback after every session</div><div class="foot">One main line, six steady years</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/reading-explorer.jpg?v=4" alt="Reading Explorer"></div><span class="line-tag">CANADA / CHINA</span><h3>Reading Explorer<br>Series</h3><p>National Geographic Reading Explorer, read closely: words, sentences, and questions unpacked paragraph by paragraph; vocabulary and grammar solved inside real sentences.</p><div class="app-note">📱 Interactive practice app included — feedback after every session</div><div class="foot">Textbooks give input, apps give feedback, teachers give direction</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/unlock.jpg?v=4" alt="Unlock"></div><span class="line-tag">CHINA LINE</span><h3>Unlock Series</h3><p>Cambridge Unlock Listening &amp; Speaking Levels 1–3 and Reading &amp; Writing Levels 2–3: 12 sessions × 1.5 hours, with placement testing before enrolment so training matches the student's real level.</p><div class="app-note">📱 Interactive practice app included — feedback after every session</div><div class="foot">Fix the weak spot, precisely</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/great-writing.jpg?v=4" alt="Great Writing"></div><span class="line-tag">CANADA / CHINA</span><h3>Great Writing Series</h3><p>National Geographic Great Writing: systematic writing training from sentences to paragraphs to full essays, 12 sessions × 1.5 hours.</p><div class="app-note">📱 Interactive practice app included — feedback after every session</div><div class="foot">From sentences to essays</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/esl-rw.jpg?v=4" alt="Reading and Writing Skills"></div><span class="line-tag">CANADA LINE</span><h3>ESL Academic<br>Reading &amp; Writing</h3><p>Small-group reading and writing for local elementary and secondary students: authentic reading input, writing structure, and school assignments and exam genres mastered step by step.</p><div class="app-note">📱 Interactive practice app included — feedback after every session</div><div class="foot">Speak well. Write even better.</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/grammar-in-use.jpg?v=4" alt="English Grammar in Use"></div><span class="line-tag">CHINA LINE</span><h3>Grammar in Use</h3><p>Cambridge Grammar in Use (red, blue, and green books): grammar solved inside real sentences — no empty theory, all application.</p><div class="app-note">📱 Interactive practice app included — feedback after every session</div><div class="foot">Grammar, solved in sentences</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/think.jpg?v=1" alt="Cambridge Think"></div><span class="line-tag">CHINA LINE</span><h3>Cambridge Think<br>Series</h3><p>Cambridge Think for teens: Think 1 in Grade 7 alongside Reading Explorer Foundations — grammar and reading skills advancing together, aligned with school units and test formats.</p><div class="app-note">📱 Interactive practice app included — feedback after every session</div><div class="foot">Grammar and reading, together</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/wonderskills.jpg?v=1" alt="WonderSkills"></div><span class="line-tag">CANADA LINE</span><h3>WonderSkills<br>Series</h3><p>McGraw Hill WonderSkills leveled reading — Starter, Basic, Intermediate, Advanced, and Master: the Canada-line main textbook from phonics and early reading to paragraph and structured writing in Grades 1–5.</p><div class="app-note">📱 Interactive practice app included — feedback after every session</div><div class="foot">Leveled reading, step by step</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/wonders.jpg?v=1" alt="McGraw Hill Wonders"></div><span class="line-tag">CANADA LINE</span><h3>Wonders<br>Series</h3><p>McGraw Hill Wonders, the North American ELA program: selected Grade 6 units for deep reading and first argumentative writing — claim, evidence, and explanation — aligned with EQAO Grade 6.</p><div class="app-note">📱 Interactive practice app included — feedback after every session</div><div class="foot">Authentic ELA, deep reading</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/reach-higher.jpg?v=1" alt="Reach Higher"></div><span class="line-tag">CANADA LINE</span><h3>Reach Higher<br>Series</h3><p>National Geographic Reach Higher 1A–6B: the elementary newcomer bridge — from everyday English to academic English, joining the ELA main line within one to two years.</p><div class="app-note">📱 Interactive practice app included — feedback after every session</div><div class="foot">The newcomer bridge to the main line</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/chinese.jpg?v=5" alt="Chinese textbook"></div><span class="line-tag">CANADA LINE</span><h3>Chinese<br>Reading &amp; Writing</h3><p>Chinese reading and writing for local Chinese-heritage children in Canada, taught by an Ontario OCT-certified teacher.</p><div class="app-note">📱 Interactive practice app included — feedback after every session</div><div class="foot">Where language meets heritage</div></div>
     </div>
   </section>
 
@@ -418,8 +258,7 @@ footer .small{font-size:13px;color:#9aa3b2}
       <div class="card"><div class="cover"><img src="assets/covers/ielts.jpg?v=4" alt="IELTS General Training"></div><span class="line-tag">CANADA / CHINA</span><h3>IELTS<br>General Training</h3><p>IELTS General preparation for immigration and work: listening, reading, writing, and speaking trained item by item with mock-test feedback.</p><div class="app-note">📱 Interactive practice app included — feedback after every session</div><div class="foot">All four skills, mastered</div></div>
       <div class="card"><div class="cover"><img src="assets/covers/after-school.jpg?v=4" alt="After-School Program"></div><span class="line-tag">CANADA LINE</span><h3>After-School Program</h3><p>A second classroom after school in Markham: homework support, shared reading, board games, and good study habits.</p><div class="app-note">📱 Interactive practice app included — feedback after every session</div><div class="foot">The second classroom after school</div></div>
       <div class="card"><div class="cover"><img src="assets/covers/winter-camp.jpg?v=4" alt="Winter and Summer Camp"></div><span class="line-tag">CANADA LINE</span><h3>Winter &amp; Summer Camp</h3><p>Indoor holiday intensives: literacy and math in the morning, board games and crafts in the afternoon.</p><div class="app-note">📱 Interactive practice app included — feedback after every session</div><div class="foot">Indoor camp · Make the break count</div></div>
-      <div class="card"><div class="cover"><img src="assets/covers/newcomer.jpg?v=4" alt="Newcomer Bridge"></div><span class="line-tag">CANADA LINE</span><h3>Newcomer Bridge</h3><p>The newcomer ESL bridge: Reach Higher for elementary, Reading Explorer Foundations → 1 for middle school, Reading Explorer 2 → 3 for high school — grouped by level, joining the ELA main line within 1–2 years. Comes with its own video interactive lessons: animated video lessons plus interactive practice.</p><div class="app-note">🎬 Video interactive lessons included — animated lessons + practice</div><div class="foot">Land in Canada, straight into the classroom</div></div>
-      <div class="card"><div class="cover"><img src="assets/covers/chinese.jpg?v=5" alt="Chinese textbook"></div><span class="line-tag">CANADA LINE</span><h3>Chinese<br>Reading &amp; Writing</h3><p>Chinese reading and writing for heritage learners, taught by Jo, an Ontario OCT-certified teacher.</p><div class="foot">Where language meets heritage</div></div>
+      <div class="card"><div class="cover"><img src="assets/covers/newcomer.jpg?v=4" alt="Newcomer Bridge"></div><span class="line-tag">CANADA LINE</span><h3>Newcomer Bridge</h3><p>English for newly landed families — children and adults: school and daily-life English and parent-teacher communication. Comes with its own video interactive lessons: animated video lessons plus interactive practice.</p><div class="app-note">🎬 Video interactive lessons included — animated lessons + practice</div><div class="foot">Land in Canada, straight into the classroom</div></div>
       <div class="card"><div class="cover"><img src="assets/covers/interactive-apps.jpg?v=4" alt="Interactive Practice Apps"></div><span class="line-tag">CANADA / CHINA</span><h3>Interactive<br>Practice Apps</h3><p>Every unit comes with an interactive practice app: vocabulary audio, sentence workshops, story time, games, and self-check challenges. Enrolled students enter through the personal link sent by their teacher.</p><div class="app-note">📱 Interactive practice app included — feedback after every session</div><div class="foot">Practice is no longer a black box</div></div>
     </div>
   </section>
