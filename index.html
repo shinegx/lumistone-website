@@ -129,6 +129,10 @@ footer .small{font-size:13px;color:#9aa3b2}
 .method .steps{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 .method .steps span{border:1.5px solid rgba(255,255,255,.7);border-radius:999px;padding:6px 18px;font-weight:700;font-size:14px}
 .note{color:var(--muted);font-size:13px;margin-top:14px}
+.story{max-width:860px;margin:auto;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:14px;padding:38px 44px;box-shadow:0 4px 16px rgba(22,35,58,.05)}
+@media(max-width:560px){.story{padding:28px 24px}}
+.story p{font-size:16px;color:#3d4a5c;margin-bottom:16px}
+.story .story-slogan{font-family:Georgia,"Noto Serif SC","Songti SC",serif;font-style:italic;font-size:20px;color:var(--brick);text-align:center;margin:22px 0 0}
 .lang-panel{display:none}
 .lang-panel.on{display:block}
 </style>
@@ -139,10 +143,10 @@ footer .small{font-size:13px;color:#9aa3b2}
     <img class="logo" src="assets/logo.png" alt="LumiStone">
     <div class="brand"><div class="b1">LumiStone Education</div><div class="b2">光 石 教 育</div></div>
     <nav class="links on" id="nav-zh">
-      <a href="#series-zh">课程体系</a><a href="#projects-zh">项目与服务</a><a href="#apps-zh">互动程序</a><a href="#teachers-zh">老师</a><a href="#contact-zh">联系我们</a>
+      <a href="#story-zh">品牌故事</a><a href="#series-zh">课程体系</a><a href="#projects-zh">项目与服务</a><a href="#apps-zh">互动程序</a><a href="#teachers-zh">老师</a><a href="#contact-zh">联系我们</a>
     </nav>
     <nav class="links" id="nav-en">
-      <a href="#series-en">Curriculum</a><a href="#projects-en">Programs</a><a href="#apps-en">Interactive Apps</a><a href="#teachers-en">Teachers</a><a href="#contact-en">Contact Us</a>
+      <a href="#story-en">Our Story</a><a href="#series-en">Curriculum</a><a href="#projects-en">Programs</a><a href="#apps-en">Interactive Apps</a><a href="#teachers-en">Teachers</a><a href="#contact-en">Contact Us</a>
     </nav>
     <div class="lang-toggle" role="group" aria-label="Language">
       <button id="btn-zh" class="active" onclick="setLang('zh')">中文</button>
@@ -166,6 +170,16 @@ footer .small{font-size:13px;color:#9aa3b2}
     </div>
     <div class="hero-photo"><img src="assets/toronto.jpg" alt="多伦多"></div>
   </div>
+
+  <section id="story-zh">
+    <div class="sec-head"><span class="tag">品牌故事</span><h2>语言之中，遇见文化根脉</h2><div class="rule"></div></div>
+    <div class="story">
+      <p>我在某东方教了十六年英文，教过上万个孩子。后来移居多伦多万锦，我发现自己教的其实是同一种东西：语言从来不只是工具，它是一个人文化的根。</p>
+      <p>对学英文的孩子，阅读与写作是向外打开世界的门——读懂故事、写清想法，才能走进另一种文化看世界。对在加拿大长大的华裔孩子，中文读写是向内守住根的路——认得汉字、读得懂中文，才接得上家族与来处。</p>
+      <p>光石教育因此有两条线：英文向外，中文向内。两条线，一个理念。</p>
+      <p class="story-slogan">语言之中，遇见文化根脉</p>
+    </div>
+  </section>
 
   <section id="series-zh">
     <div class="sec-head"><span class="tag">课程体系</span><h2>两条 K-12 英语课程体系</h2><div class="rule"></div>
@@ -310,6 +324,16 @@ footer .small{font-size:13px;color:#9aa3b2}
     </div>
     <div class="hero-photo"><img src="assets/toronto.jpg" alt="Toronto"></div>
   </div>
+
+  <section id="story-en">
+    <div class="sec-head"><span class="tag">OUR STORY</span><h2>Where Language Meets Heritage</h2><div class="rule"></div></div>
+    <div class="story">
+      <p>For sixteen years I taught English at a leading education group in China, working with more than ten thousand students. After moving to Markham, in the Greater Toronto Area, I realized I had been teaching the same thing all along: language is never just a tool. It is the root of a person's culture.</p>
+      <p>For children learning English, reading and writing open a door outward — to understand stories, express ideas clearly, and step into another culture's way of seeing the world. For Chinese-heritage children growing up in Canada, Chinese reading and writing lead inward — recognizing characters and reading Chinese keeps them connected to their family and where they come from.</p>
+      <p>That is why LumiStone has two lines: English reaching out, Chinese holding the root. Two lines, one belief — and the reason behind every lesson we teach.</p>
+      <p class="story-slogan">Where Language Meets Heritage</p>
+    </div>
+  </section>
 
   <section id="series-en">
     <div class="sec-head"><span class="tag">CURRICULUM</span><h2>Two K-12 English Pathways</h2><div class="rule"></div>
